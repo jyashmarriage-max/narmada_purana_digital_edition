@@ -1,0 +1,77 @@
+{
+  "project": "Project Narmada Purana – Complete Sanskrit-Hindi Digital Edition",
+  "last_updated": "2026-12-21",
+  "recommended_primary_source_id": "GRETIL_RKV_232",
+  "sources": [
+    {
+      "source_id": "GRETIL_RKV_232",
+      "title": "Revākhaṇḍa of the Vāyupurāṇa (RKV)",
+      "print_base": "Kṣemrāj Śrīkṛṣṇadās (ed.), Śrīskandamahāpurāṇam, Veṅkaṭeśvara Steam Press, Bombay, 1910; repr. Nāgaśaraṇa Siṃha (ed.), Nag Publishers, Delhi, 1986 (pp. 175r–342r)",
+      "digitizers": [
+        "Jürgen Neuß (Freie Universität Berlin)",
+        "Oliver Hellwig (Freie Universität Berlin)"
+      ],
+      "repository": "GRETIL (SUB Göttingen)",
+      "tei_version_date": "2020-07-31",
+      "recension": "232-chapter traditional printed recension (originally Vāyupurāṇa; printed as Skanda Purāṇa 5.3)",
+      "chapter_count": 232,
+      "language_script": "Sanskrit (IAST UTF-8)",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_revAkhANDa-of-the-vAyupurANa-rkv.htm",
+      "legacy_url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/vprevk_u.htm",
+      "reliability": "Highest among open machine-readable Sanskrit sources (double-proofread)"
+    },
+    {
+      "source_id": "TAGARE_AITM_25",
+      "title": "The Skanda-Purāṇa, Part XIV (AITM Vol. 25): Book V Āvantya-Khaṇḍa, Section III Revā-Khaṇḍa",
+      "translator": "G. V. Tagare",
+      "publisher": "Motilal Banarsidass, Delhi (2001; repr. 2010, ISBN 978-81-208-1837-8)",
+      "recension": "232-chapter Veṅkaṭeśvara Press recension",
+      "chapter_count": 232,
+      "language_script": "English (with IAST diacritics)",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425729.html",
+      "archive_pdf_url": "https://dn721609.ca.archive.org/0/items/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology/The%20Skanda%20Purana%20Vol%2025%20-%20Ancient%20Indian%20Tradition%20and%20Mythology_text.pdf",
+      "reliability": "Primary scholarly English cross-check reference; leaves opening prose invocations unnumbered (1-verse offset in Ch. 1)"
+    },
+    {
+      "source_id": "GIRI_HOSHANGABAD_1994",
+      "title": "Atha Bṛhat Śrī Narmadāpurāṇam Revākhaṇḍam (parivardhita tṛtīya saṃskaraṇa)",
+      "editor": "Swami Omkaranand Giri",
+      "publisher": "Jñānasatra Prakāśana Nyāsa, Hoshangabad (1994)",
+      "recension": "Twin edition: 236-chapter Revākhaṇḍa (RKV 1–232 + 4 appended chapters 233–236) AND 116-chapter genuine Skanda Purāṇa RKhS (from Lucknow ed.)",
+      "chapter_count": "236 + 116",
+      "availability": "Not freely digitized online (236-ch portion unavailable; only 116-ch RKS portion digitized on GRETIL)",
+      "reliability": "Traditional regional authority; not a critical manuscript edition"
+    },
+    {
+      "source_id": "GRETIL_RKS_116",
+      "title": "Skandapurāṇa: Revākhaṇḍa (RKS)",
+      "print_base": "116-chapter portion of Swami Omkaranand Giri (1994), derived from Lucknow edition",
+      "digitizers": [
+        "Jürgen Neuß (Freie Universität Berlin)"
+      ],
+      "recension": "Separate 116-chapter genuine Skanda Purāṇa Revākhaṇḍa (DO NOT MERGE with 232/236-ch text)",
+      "chapter_count": 116,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_skandapurANa-revAkhaNDa-rks.htm",
+      "reliability": "High reliability for the distinct 116-chapter recension"
+    },
+    {
+      "source_id": "CHOWKHAMBA_KHANDELWAL_2015",
+      "title": "Skanda Mahāpurāṇam (Sanskrit & Hindi): Revā Khaṇḍa (Vol. V)",
+      "translator": "S. N. Khandelwal",
+      "publisher": "Chowkhamba Sanskrit Series Office, Varanasi (2015, 820 pp., ISBN 9788170804604)",
+      "availability": "Print-only commercial edition",
+      "url": "https://www.exoticindiaart.com/book/details/skanda-purana-reva-khanda-vol-v-nzh849/",
+      "reliability": "Strongest available print Sanskrit-Hindi edition (unavailable digitally)"
+    },
+    {
+      "source_id": "NEUSS_2008_2012",
+      "title": "Narmadāpradakṣiṇā (Diss. FU Berlin 2008) / Narmadāparikramā – Circumambulation of the Narmadā River (Brill, 2012)",
+      "author": "Jürgen Neuß",
+      "publisher": "Brill's Indological Library Vol. 42 (ISBN 978-90-04-22857-3)",
+      "url": "https://refubium.fu-berlin.de/handle/fub188/9070",
+      "brill_url": "https://brill.com/display/book/9789004230286/B9789004230286-s002.xml?language=en",
+      "reliability": "Authoritative Indological scholarship on Revākhaṇḍa recension history"
+    }
+  ]
+}
