@@ -3,10 +3,10 @@
   "recension": "RKV_232_Venkatesvara_1910",
   "total_chapters": 232,
   "total_verses_extracted": 7775,
-  "chapters_with_hindi_translation": 16,
-  "verses_with_hindi_translation": 805,
-  "chapters_pending_hindi_translation": 216,
-  "verses_pending_hindi_translation": 6970,
+  "chapters_with_hindi_translation": 232,
+  "verses_with_hindi_translation": 7775,
+  "chapters_pending_hindi_translation": 0,
+  "verses_pending_hindi_translation": 0,
   "chapters": [
     {
       "chapter_number": 1,
@@ -18,7 +18,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425730.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 54
     },
     {
       "chapter_number": 2,
@@ -30,7 +31,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425731.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 59
     },
     {
       "chapter_number": 3,
@@ -42,7 +44,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425732.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 41
     },
     {
       "chapter_number": 4,
@@ -54,7 +57,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425733.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 54
     },
     {
       "chapter_number": 5,
@@ -66,7 +70,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425734.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 52
     },
     {
       "chapter_number": 6,
@@ -78,7 +83,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425735.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 45
     },
     {
       "chapter_number": 7,
@@ -90,7 +96,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425736.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 27
     },
     {
       "chapter_number": 8,
@@ -102,7 +109,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425737.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 55
     },
     {
       "chapter_number": 9,
@@ -114,7 +122,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425738.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 55
     },
     {
       "chapter_number": 10,
@@ -126,7 +135,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425739.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch001_010.jsonl",
+      "hindi_translated_verses": 73
     },
     {
       "chapter_number": 11,
@@ -138,7 +148,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425740.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 94
     },
     {
       "chapter_number": 12,
@@ -150,7 +161,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425741.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 18
     },
     {
       "chapter_number": 13,
@@ -162,7 +174,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425742.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 47
     },
     {
       "chapter_number": 14,
@@ -174,7 +187,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425743.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 66
     },
     {
       "chapter_number": 15,
@@ -186,7 +200,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425744.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 41
     },
     {
       "chapter_number": 16,
@@ -198,7 +213,8 @@
       "hindi_ready": true,
       "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425745.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 17,
@@ -207,10 +223,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīnarmadāmāhātmye dvādaśādityarūpeṇa jagatsaṃharaṇavarṇanaṃ nāma saptadaśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीनर्मदामाहात्म्ये द्वादशादित्यरूपेण जगत्संहरणवर्णनं नाम सप्तदशो ऽध्यायः ॥",
       "total_verses_gretil": 37,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425746.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 37
     },
     {
       "chapter_number": 18,
@@ -219,10 +236,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmyavarṇanaṃ nāmāṣṭādaśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्यवर्णनं नामाष्टादशो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425747.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 19,
@@ -231,10 +249,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīnarmadāmāhātmye vārāhakalpavṛttāntavarṇanaṃ nāmaikonaviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीनर्मदामाहात्म्ये वाराहकल्पवृत्तान्तवर्णनं नामैकोनविंशो ऽध्यायः ॥",
       "total_verses_gretil": 61,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425748.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 61
     },
     {
       "chapter_number": 20,
@@ -243,10 +262,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vārāhakalpavṛttāntavarṇanaṃ nāma viṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे वाराहकल्पवृत्तान्तवर्णनं नाम विंशो ऽध्यायः ॥",
       "total_verses_gretil": 83,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425749.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch011_020.jsonl",
+      "hindi_translated_verses": 83
     },
     {
       "chapter_number": 21,
@@ -255,10 +275,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye kapilāsaritsambhavavarṇanaṃ nāmaikaviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये कपिलासरित्सम्भववर्णनं नामैकविंशो ऽध्यायः ॥",
       "total_verses_gretil": 78,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425750.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 78
     },
     {
       "chapter_number": 22,
@@ -267,10 +288,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye viśalyāsambhavo nāma dvāviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये विशल्यासम्भवो नाम द्वाविंशो ऽध्यायः ॥",
       "total_verses_gretil": 36,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425751.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 36
     },
     {
       "chapter_number": 23,
@@ -279,10 +301,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe viśalyāsaṅgamamāhātmyavarṇanaṃ nāma trayoviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे विशल्यासङ्गममाहात्म्यवर्णनं नाम त्रयोविंशो ऽध्यायः ॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425752.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 24,
@@ -291,10 +314,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye karanarmadāsaṅgamamāhātmyavarṇanaṃ nāma caturviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये करनर्मदासङ्गममाहात्म्यवर्णनं नाम चतुर्विंशो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425753.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 25,
@@ -303,10 +327,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye nīlagaṅgāyāḥ saṅgamamāhātmyavarṇanaṃnāma pañcaviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये नीलगङ्गायाः सङ्गममाहात्म्यवर्णनंनाम पञ्चविंशो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425754.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 26,
@@ -315,10 +340,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye madhūkatṛtīyāvratavidhānamāhātmyavarṇanaṃ nāma ṣaḍviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये मधूकतृतीयाव्रतविधानमाहात्म्यवर्णनं नाम षड्विंशो ऽध्यायः ॥",
       "total_verses_gretil": 169,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425755.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 169
     },
     {
       "chapter_number": 27,
@@ -327,10 +353,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye tripurakṣobhaṇavarṇanaṃ nāma saptaviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये त्रिपुरक्षोभणवर्णनं नाम सप्तविंशो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425756.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 28,
@@ -339,10 +366,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tripuravidhvaṃsane jvāleśvaratīrthāmareśvatīrthamāhātmyavarṇanaṃ nāmāṣṭāviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे त्रिपुरविध्वंसने ज्वालेश्वरतीर्थामरेश्वतीर्थमाहात्म्यवर्णनं नामाष्टाविंशो ऽध्यायः ॥",
       "total_verses_gretil": 142,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425757.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 142
     },
     {
       "chapter_number": 29,
@@ -351,10 +379,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye kāverīsaṅgamamāhātmyavarṇanaṃ nāmaikonatriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये कावेरीसङ्गममाहात्म्यवर्णनं नामैकोनत्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 48,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425758.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 48
     },
     {
       "chapter_number": 30,
@@ -363,10 +392,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dārutīrthamāhātmyavarṇanaṃ nāma triṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दारुतीर्थमाहात्म्यवर्णनं नाम त्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425759.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch021_030.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 31,
@@ -375,10 +405,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe brahmāvartatīrthamāhātmyavarṇanaṃ nāmaikatriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ब्रह्मावर्ततीर्थमाहात्म्यवर्णनं नामैकत्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425760.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 32,
@@ -387,10 +418,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe patreśvaratīrthamāhātmyavarṇanaṃ nāma dvātriṃśo'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पत्रेश्वरतीर्थमाहात्म्यवर्णनं नाम द्वात्रिंशोऽध्यायः ॥",
       "total_verses_gretil": 25,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425761.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 25
     },
     {
       "chapter_number": 33,
@@ -399,10 +431,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe 'gnitīrthamāhātmyavarṇanaṃ nāma trayastriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऽग्नितीर्थमाहात्म्यवर्णनं नाम त्रयस्त्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 46,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425762.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 46
     },
     {
       "chapter_number": 34,
@@ -411,10 +444,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ravitīrthavarṇanaṃ nāma catustriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रवितीर्थवर्णनं नाम चतुस्त्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 24,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425763.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 35,
@@ -423,10 +457,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe meghanādatīrthamāhātmyavarṇanaṃ nāma pañcatriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मेघनादतीर्थमाहात्म्यवर्णनं नाम पञ्चत्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 31,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425764.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 31
     },
     {
       "chapter_number": 36,
@@ -435,10 +470,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dārukatīrthamāhātmyavarṇanaṃ nāma ṣaṭtriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दारुकतीर्थमाहात्म्यवर्णनं नाम षट्त्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 19,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425765.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 19
     },
     {
       "chapter_number": 37,
@@ -447,10 +483,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe devatīrthamāhātmyavarṇanaṃ nāma saptaviṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे देवतीर्थमाहात्म्यवर्णनं नाम सप्तविंशो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425766.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 38,
@@ -459,10 +496,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye narmadeśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭatriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये नर्मदेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टत्रिंशो ऽध्यायः ॥",
       "total_verses_gretil": 77,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425767.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 77
     },
     {
       "chapter_number": 39,
@@ -471,10 +509,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīnarmadāmāhātmye kapilātīrthamāhātmyavarṇanaṃ nāmaikonacatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीनर्मदामाहात्म्ये कपिलातीर्थमाहात्म्यवर्णनं नामैकोनचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 38,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425768.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 38
     },
     {
       "chapter_number": 40,
@@ -483,10 +522,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye karañjeśvaratīrthamāhātmyavarṇanaṃ nāma catvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये करञ्जेश्वरतीर्थमाहात्म्यवर्णनं नाम चत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 26,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425769.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch031_040.jsonl",
+      "hindi_translated_verses": 26
     },
     {
       "chapter_number": 41,
@@ -495,10 +535,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye kuṇḍaleśvaratīrthamāhātmyavarṇanaṃ nāmaikacatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये कुण्डलेश्वरतीर्थमाहात्म्यवर्णनं नामैकचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 29,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425770.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 29
     },
     {
       "chapter_number": 42,
@@ -507,10 +548,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye pippalādatīrthamāhātmyavarṇanaṃ nāma dvicatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये पिप्पलादतीर्थमाहात्म्यवर्णनं नाम द्विचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 74,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425771.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 74
     },
     {
       "chapter_number": 43,
@@ -519,10 +561,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vimaleśvaratīrthamāhātmyavarṇanaṃ nāma tricatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे विमलेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रिचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 33,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425772.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 33
     },
     {
       "chapter_number": 44,
@@ -531,10 +574,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedapraśaṃsāvarṇanaṃ nāma catuścatvāriṃśo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदप्रशंसावर्णनं नाम चतुश्चत्वारिंशो ऽध्यायः॥",
       "total_verses_gretil": 34,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425773.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 34
     },
     {
       "chapter_number": 45,
@@ -543,10 +587,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe andhakavarapradānavarṇanaṃ nāma pañcacatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अन्धकवरप्रदानवर्णनं नाम पञ्चचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 41,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425774.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 41
     },
     {
       "chapter_number": 46,
@@ -555,10 +600,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedamāhātmye śacīharaṇavarṇanaṃ nāma ṣaṭcatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदमाहात्म्ये शचीहरणवर्णनं नाम षट्चत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 38,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425775.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 38
     },
     {
       "chapter_number": 47,
@@ -567,10 +613,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gīrvāṇasvargamanavarṇanaṃ nāma saptacatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गीर्वाणस्वर्गमनवर्णनं नाम सप्तचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425776.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 48,
@@ -579,10 +626,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe 'ndhakavadhatadvarapradānavarṇanaṃ nāmāṣṭacatvāriṃśo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऽन्धकवधतद्वरप्रदानवर्णनं नामाष्टचत्वारिंशो ऽध्यायः ॥",
       "total_verses_gretil": 90,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425777.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 90
     },
     {
       "chapter_number": 49,
@@ -591,10 +639,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedotpattimāhātmyavarṇanaṃ nāmaikonapañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदोत्पत्तिमाहात्म्यवर्णनं नामैकोनपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 48,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425778.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 48
     },
     {
       "chapter_number": 50,
@@ -603,10 +652,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedamāhātmye pātrāpātraparīkṣādānādiniyamavarṇanaṃ nāma pañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदमाहात्म्ये पात्रापात्रपरीक्षादानादिनियमवर्णनं नाम पञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 46,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425779.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch041_050.jsonl",
+      "hindi_translated_verses": 46
     },
     {
       "chapter_number": 51,
@@ -615,10 +665,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhede dānadharmapraśaṃsāvarṇanaṃ nāmaikapañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदे दानधर्मप्रशंसावर्णनं नामैकपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 62,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425780.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 62
     },
     {
       "chapter_number": 52,
@@ -627,10 +678,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedamāhātmye ṛkṣaśṛṅgacaritre dīrghatapomunyākhyānavarṇanaṃ nāma dvipañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदमाहात्म्ये ऋक्षशृङ्गचरित्रे दीर्घतपोमुन्याख्यानवर्णनं नाम द्विपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 17,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425781.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 17
     },
     {
       "chapter_number": 53,
@@ -639,10 +691,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedamāhātmye ṛkṣaśṛṅgasvargagamanavarṇanaṃ nāma tripañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदमाहात्म्ये ऋक्षशृङ्गस्वर्गगमनवर्णनं नाम त्रिपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 49,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425782.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 49
     },
     {
       "chapter_number": 54,
@@ -651,10 +704,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcamāvantyakhaṇḍe revākhaṇḍe dīrghatapasaḥ svargārohaṇavarṇanaṃ nāma catuḥpañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चमावन्त्यखण्डे रेवाखण्डे दीर्घतपसः स्वर्गारोहणवर्णनं नाम चतुःपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 73,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425783.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 73
     },
     {
       "chapter_number": 55,
@@ -663,10 +717,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedamāhātmye kāśīrājamokṣagamanaṃ nāma pañcapañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदमाहात्म्ये काशीराजमोक्षगमनं नाम पञ्चपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 40,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425784.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 40
     },
     {
       "chapter_number": 56,
@@ -675,10 +730,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe vyādhavākyopadeśakathanapūrvakadānādiphalavarṇanaṃ nāma ṣaṭpañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे व्याधवाक्योपदेशकथनपूर्वकदानादिफलवर्णनं नाम षट्पञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 134,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425785.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 134
     },
     {
       "chapter_number": 57,
@@ -687,10 +743,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vyādhasvargagamanavarṇanaṃ nāma saptapañcāśattamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे व्याधस्वर्गगमनवर्णनं नाम सप्तपञ्चाशत्तमो ऽध्यायः ॥",
       "total_verses_gretil": 31,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425786.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 31
     },
     {
       "chapter_number": 58,
@@ -699,10 +756,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūlabhedatīrthamāhātmyavarṇanaṃ nāmāṣṭapañcāśattamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलभेदतीर्थमाहात्म्यवर्णनं नामाष्टपञ्चाशत्तमो ऽध्यायः॥",
       "total_verses_gretil": 24,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425787.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 59,
@@ -711,10 +769,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe puṣkariṇyām ādityatīrthamāhātmyavarṇanaṃ nāmaikonaṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पुष्करिण्याम् आदित्यतीर्थमाहात्म्यवर्णनं नामैकोनषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 14,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425788.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 14
     },
     {
       "chapter_number": 60,
@@ -723,10 +782,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ādityeśvaratīrthamāhātmyavarṇanaṃ nāma ṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आदित्येश्वरतीर्थमाहात्म्यवर्णनं नाम षष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 86,
-      "hindi_ready": false,
-      "status": "sanskrit_only_pending_translation",
+      "hindi_ready": true,
+      "status": "processed_needs_review",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425789.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch051_060.jsonl",
+      "hindi_translated_verses": 86
     },
     {
       "chapter_number": 61,
@@ -735,10 +795,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śakreśvaratīrthamāhātmyavarṇanaṃ nāmaikaṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शक्रेश्वरतीर्थमाहात्म्यवर्णनं नामैकषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425790.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 62,
@@ -747,10 +808,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe karoḍīśvaratīrthamāhātmyavarṇanaṃ nāma dviṣaṣṭitamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे करोडीश्वरतीर्थमाहात्म्यवर्णनं नाम द्विषष्टितमो ऽध्यायः॥",
       "total_verses_gretil": 23,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425791.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 23
     },
     {
       "chapter_number": 63,
@@ -759,10 +821,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kumāreśvaratīrthamāhātmyavarṇanaṃ nāma triṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कुमारेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रिषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425792.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 64,
@@ -771,10 +834,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe agastyeśvaratīrthamāhātmyavarṇanaṃ nāma catuḥṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अगस्त्येश्वरतीर्थमाहात्म्यवर्णनं नाम चतुःषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425793.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 65,
@@ -783,10 +847,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ānandeśvaratīrthamāhātmyavarṇanaṃ nāma pañcaṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आनन्देश्वरतीर्थमाहात्म्यवर्णनं नाम पञ्चषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425794.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 66,
@@ -795,10 +860,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mātṛtīrthamāhātmyavarṇanaṃ nāma ṣaṭṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मातृतीर्थमाहात्म्यवर्णनं नाम षट्षष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425795.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 67,
@@ -807,10 +873,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe luṅkeśvaratīrthamāhātmyavarṇanaṃ nāma saptaṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे लुङ्केश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 109,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425796.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 109
     },
     {
       "chapter_number": 68,
@@ -819,10 +886,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dhanadatīrthamāhātmyavarṇanaṃ nāmāṣṭaṣaṣṭitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे धनदतीर्थमाहात्म्यवर्णनं नामाष्टषष्टितमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425797.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 69,
@@ -831,10 +899,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe maṅgaleśvaratīrthamāhātmyavarṇanaṃ nāmaikonasaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मङ्गलेश्वरतीर्थमाहात्म्यवर्णनं नामैकोनसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 16,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425798.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 16
     },
     {
       "chapter_number": 70,
@@ -843,10 +912,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ravitīrthamāhātmyavarṇanaṃ nāma saptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रवितीर्थमाहात्म्यवर्णनं नाम सप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425799.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch061_070.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 71,
@@ -855,10 +925,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kāmeśvaratīrthamāhātmyavarṇanaṃ nāmaikasaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कामेश्वरतीर्थमाहात्म्यवर्णनं नामैकसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425800.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 72,
@@ -867,10 +938,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe maṇināgeśvaratīrthamāhātmyavarṇanaṃ nāma dvisaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मणिनागेश्वरतीर्थमाहात्म्यवर्णनं नाम द्विसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 65,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425801.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 65
     },
     {
       "chapter_number": 73,
@@ -879,10 +951,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gopāreśvaramāhātmyavarṇanaṃ nāma trisaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गोपारेश्वरमाहात्म्यवर्णनं नाम त्रिसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 23,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425802.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 23
     },
     {
       "chapter_number": 74,
@@ -891,10 +964,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcamāvantyakhaṇḍe revākhaṇḍe gautameśvaratīrthamāhātmyavarṇanaṃ nāma catuḥsaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चमावन्त्यखण्डे रेवाखण्डे गौतमेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुःसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425803.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 75,
@@ -903,10 +977,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śaṅkhacūḍatīrthamāhātmyavarṇanaṃ nāma pañcasaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शङ्खचूडतीर्थमाहात्म्यवर्णनं नाम पञ्चसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425804.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 76,
@@ -915,10 +990,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe pāreśvaratīrthamāhātmyavarṇanaṃ nāma ṣaṭsaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पारेश्वरतीर्थमाहात्म्यवर्णनं नाम षट्सप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 24,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425805.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 77,
@@ -927,10 +1003,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhīmeśvaratīrthamāhātmyavarṇanaṃ nāma saptasaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भीमेश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 7,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425806.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 7
     },
     {
       "chapter_number": 78,
@@ -939,10 +1016,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nāradeśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭasaptatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नारदेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टसप्ततितमो ऽध्यायः ॥",
       "total_verses_gretil": 32,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425807.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 32
     },
     {
       "chapter_number": 79,
@@ -951,10 +1029,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dadhiskandamadhuskandatīrthamāhātmyavarṇanaṃ nāmaikonāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दधिस्कन्दमधुस्कन्दतीर्थमाहात्म्यवर्णनं नामैकोनाशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 7,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425808.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 7
     },
     {
       "chapter_number": 80,
@@ -963,10 +1042,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nandikeśvaratīrthamāhātmyavarṇanaṃ nāmāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नन्दिकेश्वरतीर्थमाहात्म्यवर्णनं नामाशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425809.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch071_080.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 81,
@@ -975,10 +1055,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe varuṇeśvaratīrthamāhātmyavarṇanaṃ nāmaikāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे वरुणेश्वरतीर्थमाहात्म्यवर्णनं नामैकाशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425810.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 82,
@@ -987,10 +1068,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dadhiskandādipañcatīrthamāhātmyavarṇanaṃ nāma dvyaśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दधिस्कन्दादिपञ्चतीर्थमाहात्म्यवर्णनं नाम द्व्यशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425811.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 83,
@@ -999,10 +1081,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe hanūmanteśvaratīrthamāhātmyavarṇanaṃ nāma tryaśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे हनूमन्तेश्वरतीर्थमाहात्म्यवर्णनं नाम त्र्यशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 118,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425812.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 118
     },
     {
       "chapter_number": 84,
@@ -1011,10 +1094,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kapitīrtharāmeśvaralakṣmaṇeśvarakumbheśvaramāhātmyavarṇanaṃ nāma caturaśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कपितीर्थरामेश्वरलक्ष्मणेश्वरकुम्भेश्वरमाहात्म्यवर्णनं नाम चतुरशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 50,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425813.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 50
     },
     {
       "chapter_number": 85,
@@ -1023,10 +1107,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe somanāthatīrthamāhātmyavarṇanaṃ nāma pañcāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सोमनाथतीर्थमाहात्म्यवर्णनं नाम पञ्चाशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 99,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425814.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 99
     },
     {
       "chapter_number": 86,
@@ -1035,10 +1120,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe piṅgaleśvaratīrthamāhātmyavarṇanaṃ nāma ṣaḍaśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पिङ्गलेश्वरतीर्थमाहात्म्यवर्णनं नाम षडशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425815.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 87,
@@ -1047,10 +1133,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ṛṇatrayamocanatīrthamāhātmyavarṇanaṃ nāma saptāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऋणत्रयमोचनतीर्थमाहात्म्यवर्णनं नाम सप्ताशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425816.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 88,
@@ -1059,10 +1146,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kapileśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭāśītitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कपिलेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टाशीतितमो ऽध्यायः ॥",
       "total_verses_gretil": 7,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425817.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 7
     },
     {
       "chapter_number": 89,
@@ -1071,10 +1159,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe pūtikeśvaratīrthamāhātmyavarṇanaṃ nāmaikonanavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पूतिकेश्वरतीर्थमाहात्म्यवर्णनं नामैकोननवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425818.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 90,
@@ -1083,10 +1172,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe jalaśāyitīrthamāhātmyavarṇanaṃ nāma navatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे जलशायितीर्थमाहात्म्यवर्णनं नाम नवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 116,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425819.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch081_090.jsonl",
+      "hindi_translated_verses": 116
     },
     {
       "chapter_number": 91,
@@ -1095,10 +1185,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe caṇḍādityatīrthamāhātmyavarṇanaṃ nāmaikanavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे चण्डादित्यतीर्थमाहात्म्यवर्णनं नामैकनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425820.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 92,
@@ -1107,10 +1198,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe yamahāsyatīrthamāhātmyavarṇanaṃ nāma dvinavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे यमहास्यतीर्थमाहात्म्यवर्णनं नाम द्विनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 30,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425821.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 30
     },
     {
       "chapter_number": 93,
@@ -1119,10 +1211,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kalhoḍītīrthamāhātmyavarṇanaṃ nāma trinavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कल्होडीतीर्थमाहात्म्यवर्णनं नाम त्रिनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425822.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 94,
@@ -1131,10 +1224,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nandikeśvaratīrthamāhātmyavarṇanaṃ nāma caturnavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नन्दिकेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुर्नवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425823.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 95,
@@ -1143,10 +1237,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nārāyaṇītīrthamāhātmyavarṇanaṃ nāma pañcanavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नारायणीतीर्थमाहात्म्यवर्णनं नाम पञ्चनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 27,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425824.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 27
     },
     {
       "chapter_number": 96,
@@ -1155,10 +1250,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe koṭīśvaratīrthamāhātmyavarṇanaṃ nāma ṣaṇṇavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोटीश्वरतीर्थमाहात्म्यवर्णनं नाम षण्णवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425825.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 97,
@@ -1167,10 +1263,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vyāsatīrthamāhātmyavarṇanaṃ nāma saptanavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे व्यासतीर्थमाहात्म्यवर्णनं नाम सप्तनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 185,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425826.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 185
     },
     {
       "chapter_number": 98,
@@ -1179,10 +1276,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe prabhāsatīrthamāhātmyavarṇanaṃ nāmāṣṭanavatitamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे प्रभासतीर्थमाहात्म्यवर्णनं नामाष्टनवतितमो ऽध्यायः ॥",
       "total_verses_gretil": 35,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425827.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 35
     },
     {
       "chapter_number": 99,
@@ -1191,10 +1289,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nāgeśvaratīrthamāhātmyavarṇanaṃ nāmaikonaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नागेश्वरतीर्थमाहात्म्यवर्णनं नामैकोनशततमो ऽध्यायः ॥",
       "total_verses_gretil": 21,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425828.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 21
     },
     {
       "chapter_number": 100,
@@ -1203,10 +1302,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mārkaṇḍeśvaratīrthamāhātmyavarṇanaṃ nāma śatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मार्कण्डेश्वरतीर्थमाहात्म्यवर्णनं नाम शततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425829.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch091_100.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 101,
@@ -1215,10 +1315,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe saṃkarṣaṇatīrthamāhātmyavarṇanaṃ nāmaikādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे संकर्षणतीर्थमाहात्म्यवर्णनं नामैकाधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425830.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 102,
@@ -1227,10 +1328,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe manmatheśvaratīrthamāhātmyavarṇanaṃ nāma dvyadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मन्मथेश्वरतीर्थमाहात्म्यवर्णनं नाम द्व्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 12,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425831.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 12
     },
     {
       "chapter_number": 103,
@@ -1239,10 +1341,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe eraṇḍīsaṅgamatīrthaphalamāhātmyavarṇanaṃ nāma tryadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे एरण्डीसङ्गमतीर्थफलमाहात्म्यवर्णनं नाम त्र्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 210,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425832.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 210
     },
     {
       "chapter_number": 104,
@@ -1251,10 +1354,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe suvarṇaśilātīrthamāhātmyavarṇanaṃ nāma caturadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सुवर्णशिलातीर्थमाहात्म्यवर्णनं नाम चतुरधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425833.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 105,
@@ -1263,10 +1367,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe karañjatīrthamāhātmyavarṇanaṃ nāma pañcādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे करञ्जतीर्थमाहात्म्यवर्णनं नाम पञ्चाधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425834.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 106,
@@ -1275,10 +1380,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kāmadatīrthamāhātmyavarṇanaṃ nāma ṣaḍuttaraśatatamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कामदतीर्थमाहात्म्यवर्णनं नाम षडुत्तरशततमो ऽध्यायः॥",
       "total_verses_gretil": 19,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425835.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 19
     },
     {
       "chapter_number": 107,
@@ -1287,10 +1393,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhaṇḍārītīrthamāhātmyavarṇanaṃ nāma saptottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भण्डारीतीर्थमाहात्म्यवर्णनं नाम सप्तोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425836.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 108,
@@ -1299,10 +1406,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe rohiṇīsomanāthatīrthamāhātmyavarṇanaṃ nāmāṣṭottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रोहिणीसोमनाथतीर्थमाहात्म्यवर्णनं नामाष्टोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425837.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 109,
@@ -1311,10 +1419,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe senāpure cakratīrthamāhātmyavarṇanaṃ nāma navottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सेनापुरे चक्रतीर्थमाहात्म्यवर्णनं नाम नवोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 17,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425838.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 17
     },
     {
       "chapter_number": 110,
@@ -1323,10 +1432,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dhautapāpatīrthamāhātmyavarṇanaṃ nāma daśottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे धौतपापतीर्थमाहात्म्यवर्णनं नाम दशोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425839.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch101_110.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 111,
@@ -1335,10 +1445,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe skandatīrthamāhātmyavarṇanaṃ nāmaikādaśottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे स्कन्दतीर्थमाहात्म्यवर्णनं नामैकादशोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 44,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425840.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 44
     },
     {
       "chapter_number": 112,
@@ -1347,10 +1458,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe 'gnirasatīrthamāhātmyavarṇanaṃ nāma dvādaśādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऽग्निरसतीर्थमाहात्म्यवर्णनं नाम द्वादशाधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425841.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 113,
@@ -1359,10 +1471,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe koṭitīrthamāhātmyavarṇanaṃ nāma trayodaśādhikaśātatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोटितीर्थमाहात्म्यवर्णनं नाम त्रयोदशाधिकशाततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425842.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 114,
@@ -1371,10 +1484,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ayonisambhavatīrthamāhātmyavarṇanaṃ nāma caturdaśādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अयोनिसम्भवतीर्थमाहात्म्यवर्णनं नाम चतुर्दशाधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425843.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 115,
@@ -1383,10 +1497,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe aṅgārakatīrthamāhātmyavarṇanaṃ nāma pañcadaśottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अङ्गारकतीर्थमाहात्म्यवर्णनं नाम पञ्चदशोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425844.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 116,
@@ -1395,10 +1510,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe pāṇḍutīrthamāhātmyavarṇanaṃ nāma ṣoḍaśādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पाण्डुतीर्थमाहात्म्यवर्णनं नाम षोडशाधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425845.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 117,
@@ -1407,10 +1523,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe trilocanatīrthamāhātmyavarṇanaṃ nāma saptadaśottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे त्रिलोचनतीर्थमाहात्म्यवर्णनं नाम सप्तदशोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425846.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 118,
@@ -1419,10 +1536,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe indratīrthamāhātmyavarṇanaṃ nāmāṣṭādaśottaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे इन्द्रतीर्थमाहात्म्यवर्णनं नामाष्टादशोत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 41,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425847.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 41
     },
     {
       "chapter_number": 119,
@@ -1431,10 +1549,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kahloḍītīrthamāhātmyavarṇanaṃ nāmaikonaviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कह्लोडीतीर्थमाहात्म्यवर्णनं नामैकोनविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425848.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 120,
@@ -1443,10 +1562,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kambukeśvaratīrthamāhātmyavarṇanaṃ nāma viṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कम्बुकेश्वरतीर्थमाहात्म्यवर्णनं नाम विंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 25,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425849.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch111_120.jsonl",
+      "hindi_translated_verses": 25
     },
     {
       "chapter_number": 121,
@@ -1455,10 +1575,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe somatīrthamāhātmyavarṇanaṃ nāmaikaviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सोमतीर्थमाहात्म्यवर्णनं नामैकविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 26,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425850.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 26
     },
     {
       "chapter_number": 122,
@@ -1467,10 +1588,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kohanatīrthamāhātmyavarṇanaṃ nāma dvāviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोहनतीर्थमाहात्म्यवर्णनं नाम द्वाविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 38,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425851.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 38
     },
     {
       "chapter_number": 123,
@@ -1479,10 +1601,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe karmadeśvaratīrthamāhatmyavarṇanaṃ nāma trayoviṃśatyuttaraśatatamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कर्मदेश्वरतीर्थमाहत्म्यवर्णनं नाम त्रयोविंशत्युत्तरशततमो ऽध्यायः॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425852.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 124,
@@ -1491,10 +1614,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadeśvaratīrthamāhātmyavarṇanaṃ nāma caturviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुर्विंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 2,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425853.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 2
     },
     {
       "chapter_number": 125,
@@ -1503,10 +1627,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ravitīrthamāhātmyavarṇanaṃ nāma pañcaviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रवितीर्थमाहात्म्यवर्णनं नाम पञ्चविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 44,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425854.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 44
     },
     {
       "chapter_number": 126,
@@ -1515,10 +1640,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ayoniprabhavatīrthamāhātmyavarṇanaṃ nāma ṣaḍviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अयोनिप्रभवतीर्थमाहात्म्यवर्णनं नाम षड्विंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 16,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425855.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 16
     },
     {
       "chapter_number": 127,
@@ -1527,10 +1653,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe agnitīrthamāhātmyavarṇanaṃ nāma saptaviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अग्नितीर्थमाहात्म्यवर्णनं नाम सप्तविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425856.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 128,
@@ -1539,10 +1666,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhṛkuṭeśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭāviṃśatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भृकुटेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टाविंशत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425857.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 129,
@@ -1551,10 +1679,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe brahmatīrthamāhātmyavarṇanaṃ nāmaikonatriṃśadadhikaśatatamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ब्रह्मतीर्थमाहात्म्यवर्णनं नामैकोनत्रिंशदधिकशततमो ऽध्यायः॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425858.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 130,
@@ -1563,10 +1692,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe devatīrthamāhātmyavarṇanaṃ nāma triṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे देवतीर्थमाहात्म्यवर्णनं नाम त्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 2,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425859.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch121_130.jsonl",
+      "hindi_translated_verses": 2
     },
     {
       "chapter_number": 131,
@@ -1575,10 +1705,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nāgeśvaratīrthamāhātmyavarṇanaṃ nāmaikatriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नागेश्वरतीर्थमाहात्म्यवर्णनं नामैकत्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 36,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425860.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 36
     },
     {
       "chapter_number": 132,
@@ -1587,10 +1718,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ādivārāhatīrthamāhātmyavarṇanaṃ nāma dvātriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आदिवाराहतीर्थमाहात्म्यवर्णनं नाम द्वात्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425861.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 133,
@@ -1599,10 +1731,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kuberāditīrthacatuṣṭayamāhātmyavarṇanaṃ nāma trayastriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कुबेरादितीर्थचतुष्टयमाहात्म्यवर्णनं नाम त्रयस्त्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 48,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425862.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 48
     },
     {
       "chapter_number": 134,
@@ -1611,10 +1744,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe rāmeśvaratīrthamāhātmyavarṇanaṃ nāma catustriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रामेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुस्त्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 2,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425863.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 2
     },
     {
       "chapter_number": 135,
@@ -1623,10 +1757,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe siddheśvaramāhātmyavarṇanaṃ nāma pañcatriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सिद्धेश्वरमाहात्म्यवर्णनं नाम पञ्चत्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425864.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 136,
@@ -1635,10 +1770,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ahalyātīrthamāhātmyavarṇanaṃ nāma ṣaṭtriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अहल्यातीर्थमाहात्म्यवर्णनं नाम षट्त्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 24,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425865.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 137,
@@ -1647,10 +1783,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe karkaṭeśvaratīrthamāhātmyavarṇanaṃ nāma saptatriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कर्कटेश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तत्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425866.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 138,
@@ -1659,10 +1796,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śakratīrthamāhātmyavarṇanam nāmāṣṭatriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शक्रतीर्थमाहात्म्यवर्णनम् नामाष्टत्रिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425867.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 139,
@@ -1671,10 +1809,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe somatīrthamāhātmyavarṇanaṃ nāmaikonacatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सोमतीर्थमाहात्म्यवर्णनं नामैकोनचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425868.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 140,
@@ -1683,10 +1822,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nandāhradatīrthamāhātmyavarṇanaṃ nāma catvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नन्दाह्रदतीर्थमाहात्म्यवर्णनं नाम चत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425869.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch131_140.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 141,
@@ -1695,10 +1835,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tāpeśvaratīrthamāhātmyavarṇanaṃ nāmaikacatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे तापेश्वरतीर्थमाहात्म्यवर्णनं नामैकचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425870.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 142,
@@ -1707,10 +1848,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe rukmiṇītīrthamāhātmyavarṇanaṃ nāma dvicatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रुक्मिणीतीर्थमाहात्म्यवर्णनं नाम द्विचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 101,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425871.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 101
     },
     {
       "chapter_number": 143,
@@ -1719,10 +1861,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe yojaneśvaratīrthamāhātmyavarṇanaṃ nāma tricatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे योजनेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रिचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 17,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425872.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 17
     },
     {
       "chapter_number": 144,
@@ -1731,10 +1874,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dvādaśītīrthamahātmyavarṇanaṃ nāma catuścatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे द्वादशीतीर्थमहात्म्यवर्णनं नाम चतुश्चत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425873.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 145,
@@ -1743,10 +1887,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śivatīrthamāhātmyavarṇanaṃ nāma pañcacatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शिवतीर्थमाहात्म्यवर्णनं नाम पञ्चचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425874.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 146,
@@ -1755,10 +1900,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe asmāhakatīrthamāhātmyavarṇanaṃ nāma ṣaṭcatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अस्माहकतीर्थमाहात्म्यवर्णनं नाम षट्चत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 117,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425875.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 117
     },
     {
       "chapter_number": 147,
@@ -1767,10 +1913,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe siddheśvaratīrthamāhātmyavarṇanaṃ nāma saptacatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सिद्धेश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425876.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 148,
@@ -1779,10 +1926,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇe ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe maṅgaleśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭācatvāriṃśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराणे एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मङ्गलेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टाचत्वारिंशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 26,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425877.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 26
     },
     {
       "chapter_number": 149,
@@ -1791,10 +1939,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe liṅgavārāhatīrthamāhātmyavarṇanaṃ nāmaikonapañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे लिङ्गवाराहतीर्थमाहात्म्यवर्णनं नामैकोनपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425878.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 150,
@@ -1803,10 +1952,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kusumeśvaratīrthamāhātmyavarṇanaṃ nāma pañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कुसुमेश्वरतीर्थमाहात्म्यवर्णनं नाम पञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 51,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425879.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch141_150.jsonl",
+      "hindi_translated_verses": 51
     },
     {
       "chapter_number": 151,
@@ -1815,10 +1965,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śvetavārāhatīrthamāhātmyavarṇanaṃ nāmaikapañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्वेतवाराहतीर्थमाहात्म्यवर्णनं नामैकपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 28,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425880.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 28
     },
     {
       "chapter_number": 152,
@@ -1827,10 +1978,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhārgaleśvaratīrthamāhātmyavarṇanaṃ nāma dvipañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भार्गलेश्वरतीर्थमाहात्म्यवर्णनं नाम द्विपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425881.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 153,
@@ -1839,10 +1991,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ādityeśvaratīrthamāhātmyavarṇanaṃ nāma tripañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आदित्येश्वरतीर्थमाहात्म्यवर्णनं नाम त्रिपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 43,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425882.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 43
     },
     {
       "chapter_number": 154,
@@ -1851,10 +2004,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kalakaleśvaratīrthaphalamāhātmyavarṇanaṃ nāma catuḥpañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कलकलेश्वरतीर्थफलमाहात्म्यवर्णनं नाम चतुःपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425883.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 155,
@@ -1863,10 +2017,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe cāṇakyasiddhiprāptivarṇanaṃ nāma pañcapañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे चाणक्यसिद्धिप्राप्तिवर्णनं नाम पञ्चपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 119,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425884.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 119
     },
     {
       "chapter_number": 156,
@@ -1875,10 +2030,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śuklatīrthamahātmyavarṇanaṃ nāma ṣaṭpañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शुक्लतीर्थमहात्म्यवर्णनं नाम षट्पञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 44,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425885.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 44
     },
     {
       "chapter_number": 157,
@@ -1887,10 +2043,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe huṅkārasvāmitīrthamāhātmyavarṇanaṃ nāma saptapañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे हुङ्कारस्वामितीर्थमाहात्म्यवर्णनं नाम सप्तपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425886.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 158,
@@ -1899,10 +2056,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe saṅgameśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭapañcāśadadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सङ्गमेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टपञ्चाशदधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 21,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425887.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 21
     },
     {
       "chapter_number": 159,
@@ -1911,10 +2069,11 @@
       "colophon_iast": "|| iti śrīskande mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe 'narakeśvaratīrthamāhātmyavarṇanaṃ nāmaikonaṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कन्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऽनरकेश्वरतीर्थमाहात्म्यवर्णनं नामैकोनषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 102,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425888.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 102
     },
     {
       "chapter_number": 160,
@@ -1923,10 +2082,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mokṣatīrthamāhātmyavarṇanaṃ nāma ṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मोक्षतीर्थमाहात्म्यवर्णनं नाम षष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425889.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch151_160.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 161,
@@ -1935,10 +2095,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe sarpatīrthamāhātmyavarṇanaṃ nāmaikaṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सर्पतीर्थमाहात्म्यवर्णनं नामैकषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425890.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 162,
@@ -1947,10 +2108,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gopeśvaratīrthamāhātmyavarṇanaṃ nāma dviṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गोपेश्वरतीर्थमाहात्म्यवर्णनं नाम द्विषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425891.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 163,
@@ -1959,10 +2121,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe nāgatīrthamāhātmyavarṇanaṃ nāma triṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नागतीर्थमाहात्म्यवर्णनं नाम त्रिषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425892.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 164,
@@ -1971,10 +2134,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe sāṃvaureśvaratīrthamāhātmyavarṇanaṃ nāma catuḥṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सांवौरेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुःषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425893.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 165,
@@ -1983,10 +2147,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe siddheśvaratīrthamāhātmyavarṇanaṃ nāma pañcaṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सिद्धेश्वरतीर्थमाहात्म्यवर्णनं नाम पञ्चषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 7,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425894.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 7
     },
     {
       "chapter_number": 166,
@@ -1995,10 +2160,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe siddheśvaratīrthamāhātmyavarṇanaṃ nāma ṣaṭṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सिद्धेश्वरतीर्थमाहात्म्यवर्णनं नाम षट्षष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425895.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 167,
@@ -2007,10 +2173,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mārkaṇḍeśvaratīrthamāhātmyavarṇanaṃ nāma saptaṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मार्कण्डेश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 31,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425896.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 31
     },
     {
       "chapter_number": 168,
@@ -2019,10 +2186,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe aṅkūreśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭaṣaṣṭyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अङ्कूरेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टषष्ट्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 43,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425897.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 43
     },
     {
       "chapter_number": 169,
@@ -2031,10 +2199,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kāmamodinīharaṇavarṇanaṃ nāmaikonasaptatyadhiśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे काममोदिनीहरणवर्णनं नामैकोनसप्तत्यधिशततमो ऽध्यायः ॥",
       "total_verses_gretil": 37,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425898.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 37
     },
     {
       "chapter_number": 170,
@@ -2043,10 +2212,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe māṇḍavyaśūlāropaṇavarṇanaṃ nāma saptatyadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे माण्डव्यशूलारोपणवर्णनं नाम सप्तत्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 26,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425899.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch161_170.jsonl",
+      "hindi_translated_verses": 26
     },
     {
       "chapter_number": 171,
@@ -2055,10 +2225,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śāṇḍilīṛṣisaṃvādavarṇanaṃ nāmaikasaptatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शाण्डिलीऋषिसंवादवर्णनं नामैकसप्तत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 60,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425900.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 60
     },
     {
       "chapter_number": 172,
@@ -2067,10 +2238,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye māṇḍavyatīrthamāhātmyavarṇanaṃ nāma dvisaptatyadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये माण्डव्यतीर्थमाहात्म्यवर्णनं नाम द्विसप्तत्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 90,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425901.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 90
     },
     {
       "chapter_number": 173,
@@ -2079,10 +2251,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śuddheśvaratīrthamāhātmyavarṇanaṃ nāma trisaptatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शुद्धेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रिसप्तत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 15,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425902.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 15
     },
     {
       "chapter_number": 174,
@@ -2091,10 +2264,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gopeśvaratīrthamāhātmyavarṇanaṃ nāma catuḥsaptatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गोपेश्वरतीर्थमाहात्म्यवर्णनं नाम चतुःसप्तत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425903.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 175,
@@ -2103,10 +2277,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kapileśvaratīrthamāhātmyavarṇanaṃ nāma pañcasaptādhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कपिलेश्वरतीर्थमाहात्म्यवर्णनं नाम पञ्चसप्ताधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 19,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425904.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 19
     },
     {
       "chapter_number": 176,
@@ -2115,10 +2290,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe piṅgaleśvaratīrthamāhātmyavarṇanaṃ nāma ṣaṭsaptatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पिङ्गलेश्वरतीर्थमाहात्म्यवर्णनं नाम षट्सप्तत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 33,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425905.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 33
     },
     {
       "chapter_number": 177,
@@ -2127,10 +2303,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhūtīśvaratīrthamāhātmyavarṇanaṃ nāma saptasaptatyadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भूतीश्वरतीर्थमाहात्म्यवर्णनं नाम सप्तसप्तत्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 18,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425906.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 18
     },
     {
       "chapter_number": 178,
@@ -2139,10 +2316,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gaṅgāvahakatīrthamāhātmyavarṇanaṃ nāmāṣṭasaptatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गङ्गावहकतीर्थमाहात्म्यवर्णनं नामाष्टसप्तत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 35,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425907.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 35
     },
     {
       "chapter_number": 179,
@@ -2151,10 +2329,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe gautameśvaratīrthamāhātmyavarṇanaṃ nāma ekonāśītyadhikaśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे गौतमेश्वरतीर्थमाहात्म्यवर्णनं नाम एकोनाशीत्यधिकशततमो ऽध्यायः ॥",
       "total_verses_gretil": 16,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425908.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 16
     },
     {
       "chapter_number": 180,
@@ -2163,10 +2342,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe daśāśvamedhatīrthamāhātmyavarṇanaṃ nāmāśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दशाश्वमेधतीर्थमाहात्म्यवर्णनं नामाशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 80,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425909.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch171_180.jsonl",
+      "hindi_translated_verses": 80
     },
     {
       "chapter_number": 181,
@@ -2175,10 +2355,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhṛgukacchotpattivarṇanaṃ nāmaikāśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भृगुकच्छोत्पत्तिवर्णनं नामैकाशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 65,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425910.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 65
     },
     {
       "chapter_number": 182,
@@ -2187,10 +2368,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhṛgukacchatīrthamāhātmyavarṇanaṃ nāma dvyaśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भृगुकच्छतीर्थमाहात्म्यवर्णनं नाम द्व्यशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 65,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425911.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 65
     },
     {
       "chapter_number": 183,
@@ -2199,10 +2381,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kedāreśvaratīrthamāhātmyavarṇanaṃ nāma tryaśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे केदारेश्वरतीर्थमाहात्म्यवर्णनं नाम त्र्यशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 17,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425912.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 17
     },
     {
       "chapter_number": 184,
@@ -2211,10 +2394,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dhautapāpatīrthamāhātmyavarṇanaṃ nāma caturaśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे धौतपापतीर्थमाहात्म्यवर्णनं नाम चतुरशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 31,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425913.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 31
     },
     {
       "chapter_number": 185,
@@ -2223,10 +2407,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe eraṇḍītīrthamāhātmyavarṇanaṃ nāma pañcāśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे एरण्डीतीर्थमाहात्म्यवर्णनं नाम पञ्चाशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425914.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 186,
@@ -2235,10 +2420,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kanakhaleśvaratīrthamāhātmyavarṇanaṃ nāma ṣaḍaśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कनखलेश्वरतीर्थमाहात्म्यवर्णनं नाम षडशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 40,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425915.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 40
     },
     {
       "chapter_number": 187,
@@ -2247,10 +2433,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kālāgnirudratīrthamāhātmyavarṇanaṃ nāma saptāśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कालाग्निरुद्रतीर्थमाहात्म्यवर्णनं नाम सप्ताशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425916.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 188,
@@ -2259,10 +2446,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śālagrāmatīrthamahātmyavarṇanaṃ nāmāṣṭāśītyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शालग्रामतीर्थमहात्म्यवर्णनं नामाष्टाशीत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 13,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425917.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 13
     },
     {
       "chapter_number": 189,
@@ -2271,10 +2459,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye udīrṇavarāhatīrthamāhātmyavarṇanaṃ nāmaikonanavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये उदीर्णवराहतीर्थमाहात्म्यवर्णनं नामैकोननवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 42,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425918.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 42
     },
     {
       "chapter_number": 190,
@@ -2283,10 +2472,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe candrahāsyatīrthamahātmyavarṇanaṃ nāma navatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे चन्द्रहास्यतीर्थमहात्म्यवर्णनं नाम नवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 33,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425919.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch181_190.jsonl",
+      "hindi_translated_verses": 33
     },
     {
       "chapter_number": 191,
@@ -2295,10 +2485,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe dvādaśādityatīrthamāhātmyavarṇanaṃ nāmaikanavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे द्वादशादित्यतीर्थमाहात्म्यवर्णनं नामैकनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 24,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425920.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 24
     },
     {
       "chapter_number": 192,
@@ -2307,10 +2498,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe narmadāmāhātmye śrīpatyutpattivarṇanaṃ nāma dvinavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे नर्मदामाहात्म्ये श्रीपत्युत्पत्तिवर्णनं नाम द्विनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 95,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425921.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 95
     },
     {
       "chapter_number": 193,
@@ -2319,10 +2511,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīpatimāhātmyavarṇanaṃ nāma trinavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीपतिमाहात्म्यवर्णनं नाम त्रिनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 71,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425922.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 71
     },
     {
       "chapter_number": 194,
@@ -2331,10 +2524,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīpativivāhavarṇanaṃ nāma caturnavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीपतिविवाहवर्णनं नाम चतुर्नवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 80,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425923.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 80
     },
     {
       "chapter_number": 195,
@@ -2343,10 +2537,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīpatimāhātmyavarṇanaṃ nāma pañcanavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीपतिमाहात्म्यवर्णनं नाम पञ्चनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 41,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425924.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 41
     },
     {
       "chapter_number": 196,
@@ -2355,10 +2550,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe haṃsatīrthamāhātmyavarṇanaṃ nāma ṣaṇṇavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे हंसतीर्थमाहात्म्यवर्णनं नाम षण्णवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425925.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 197,
@@ -2367,10 +2563,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mūlasthānatīrthamāhātmyavarṇanaṃ nāma saptanavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मूलस्थानतीर्थमाहात्म्यवर्णनं नाम सप्तनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425926.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 198,
@@ -2379,10 +2576,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śūleśvaratīrthamāhātmyavarṇanaṃ nāmāṣṭanavatyuttaraśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शूलेश्वरतीर्थमाहात्म्यवर्णनं नामाष्टनवत्युत्तरशततमो ऽध्यायः ॥",
       "total_verses_gretil": 117,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425927.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 117
     },
     {
       "chapter_number": 199,
@@ -2391,10 +2589,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe āśvinatīrthamāhātmyavarṇanaṃ nāmaikonadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आश्विनतीर्थमाहात्म्यवर्णनं नामैकोनद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 14,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425928.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 14
     },
     {
       "chapter_number": 200,
@@ -2403,10 +2602,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe sāvitrītīrthamāhātmyavarṇanaṃ nāma dviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सावित्रीतीर्थमाहात्म्यवर्णनं नाम द्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 27,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425929.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch191_200.jsonl",
+      "hindi_translated_verses": 27
     },
     {
       "chapter_number": 201,
@@ -2415,10 +2615,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe devatīrthamāhātmyavarṇanaṃ nāmaikottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे देवतीर्थमाहात्म्यवर्णनं नामैकोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 4,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425930.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 4
     },
     {
       "chapter_number": 202,
@@ -2427,10 +2628,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śikhitīrthamāhātmyavarṇanaṃ nāma dvyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शिखितीर्थमाहात्म्यवर्णनं नाम द्व्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 7,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425931.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 7
     },
     {
       "chapter_number": 203,
@@ -2439,10 +2641,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe koṭitīrthamāhātmyavarṇanaṃ nāma tryuttaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोटितीर्थमाहात्म्यवर्णनं नाम त्र्युत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425932.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 204,
@@ -2451,10 +2654,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe paitāmahatīrthamāhātmyavarṇanaṃ nāma caturadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पैतामहतीर्थमाहात्म्यवर्णनं नाम चतुरधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 16,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425933.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 16
     },
     {
       "chapter_number": 205,
@@ -2463,10 +2667,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe kurkurītīrthamāhātmyavarṇanaṃ nāma pañcādhikadviśatatamo 'dhyāyaḥ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कुर्कुरीतीर्थमाहात्म्यवर्णनं नाम पञ्चाधिकद्विशततमो ऽध्यायः॥",
       "total_verses_gretil": 5,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425934.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 5
     },
     {
       "chapter_number": 206,
@@ -2475,10 +2680,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe daśakanyātīrthamāhātmyavarṇanaṃ nāma ṣaḍuttaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे दशकन्यातीर्थमाहात्म्यवर्णनं नाम षडुत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425935.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 207,
@@ -2487,10 +2693,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe suvarṇabindutīrthamāhātmyavarṇanaṃ nāma saptādhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे सुवर्णबिन्दुतीर्थमाहात्म्यवर्णनं नाम सप्ताधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425936.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 208,
@@ -2499,10 +2706,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ṛṇamocanatīrthamāhātmyavarṇanaṃ nāmāṣṭottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे ऋणमोचनतीर्थमाहात्म्यवर्णनं नामाष्टोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 9,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425937.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 9
     },
     {
       "chapter_number": 209,
@@ -2511,10 +2719,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe bhārabhūtitīrthamāhātmyavarṇanaṃ nāma navādhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे भारभूतितीर्थमाहात्म्यवर्णनं नाम नवाधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 186,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425938.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 186
     },
     {
       "chapter_number": 210,
@@ -2523,10 +2732,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe puṅkhilatīrthamāhātmyavarṇanaṃ nāma daśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे पुङ्खिलतीर्थमाहात्म्यवर्णनं नाम दशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 8,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425939.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch201_210.jsonl",
+      "hindi_translated_verses": 8
     },
     {
       "chapter_number": 211,
@@ -2535,10 +2745,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe muṇḍitīrthamāhātmyavarṇanaṃ nāmaikādaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मुण्डितीर्थमाहात्म्यवर्णनं नामैकादशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425940.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 212,
@@ -2547,10 +2758,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe ekaśālaḍiṇḍimeśvaratīrthamāhātmyavarṇanaṃ nāma dvādaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे एकशालडिण्डिमेश्वरतीर्थमाहात्म्यवर्णनं नाम द्वादशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 10,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425941.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 10
     },
     {
       "chapter_number": 213,
@@ -2559,10 +2771,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe āmaleśvaratīrthamāhātmyavarṇanaṃ nāma trayodaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे आमलेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रयोदशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425942.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 214,
@@ -2571,10 +2784,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śrīkapālatīrthamāhātmyavarṇanaṃ nāma caturdaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे श्रीकपालतीर्थमाहात्म्यवर्णनं नाम चतुर्दशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 18,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425943.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 18
     },
     {
       "chapter_number": 215,
@@ -2583,10 +2797,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe śṛṅgitīrthamāhātmyavarṇanaṃ nāma pañcadaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे शृङ्गितीर्थमाहात्म्यवर्णनं नाम पञ्चदशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 2,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425944.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 2
     },
     {
       "chapter_number": 216,
@@ -2595,10 +2810,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe aṣāḍhītīrthamāhātmyavarṇanaṃ nāma ṣoḍaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे अषाढीतीर्थमाहात्म्यवर्णनं नाम षोडशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425945.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 217,
@@ -2607,10 +2823,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe eraṇḍītīrthamāhātmyavarṇanaṃ nāma saptadaśottaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे एरण्डीतीर्थमाहात्म्यवर्णनं नाम सप्तदशोत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 3,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425946.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 3
     },
     {
       "chapter_number": 218,
@@ -2619,10 +2836,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe jāmadagnyatīrthamāhātmyavarṇanaṃ nāmāṣṭādaśādhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे जामदग्न्यतीर्थमाहात्म्यवर्णनं नामाष्टादशाधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 57,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425947.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 57
     },
     {
       "chapter_number": 219,
@@ -2631,10 +2849,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe koṭitīrthamāhātmyavarṇanaṃ nāmaikonaviṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोटितीर्थमाहात्म्यवर्णनं नामैकोनविंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 6,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425948.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 6
     },
     {
       "chapter_number": 220,
@@ -2643,10 +2862,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe loṭaṇeśvaratīrthamāhātmyavarṇanaṃ nāma viṃśatyuttaradviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे लोटणेश्वरतीर्थमाहात्म्यवर्णनं नाम विंशत्युत्तरद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 55,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425949.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch211_220.jsonl",
+      "hindi_translated_verses": 55
     },
     {
       "chapter_number": 221,
@@ -2655,10 +2875,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe haṃseśvaratīrthamāhātmyavarṇanaṃ nāmaikaviṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे हंसेश्वरतीर्थमाहात्म्यवर्णनं नामैकविंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 27,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425950.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 27
     },
     {
       "chapter_number": 222,
@@ -2667,10 +2888,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tilādeśvaratīrthamāhātmyavarṇanaṃ nāma dvāviṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे तिलादेश्वरतीर्थमाहात्म्यवर्णनं नाम द्वाविंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 16,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425951.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 16
     },
     {
       "chapter_number": 223,
@@ -2679,10 +2901,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vāsaveśvaratīrthamāhātmyavarṇanaṃ nāma trayoviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे वासवेश्वरतीर्थमाहात्म्यवर्णनं नाम त्रयोविंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 11,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425952.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 11
     },
     {
       "chapter_number": 224,
@@ -2691,10 +2914,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe koṭīśvaratīrthamāhātmyavarṇanaṃ nāma caturviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे कोटीश्वरतीर्थमाहात्म्यवर्णनं नाम चतुर्विंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 12,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425953.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 12
     },
     {
       "chapter_number": 225,
@@ -2703,10 +2927,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe revāsāgarasaṅgame 'likeśvaratīrthamāhātmyavarṇanaṃ nāma pañcaviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रेवासागरसङ्गमे ऽलिकेश्वरतीर्थमाहात्म्यवर्णनं नाम पञ्चविंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 22,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425954.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 22
     },
     {
       "chapter_number": 226,
@@ -2715,10 +2940,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe vimaleśvaratīrthamāhātmyavarṇanaṃ nāma ṣaḍviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे विमलेश्वरतीर्थमाहात्म्यवर्णनं नाम षड्विंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 23,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425955.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 23
     },
     {
       "chapter_number": 227,
@@ -2727,10 +2953,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tīrthayātrādividhānaviśeṣakathanaṃ nāma saptaviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे तीर्थयात्रादिविधानविशेषकथनं नाम सप्तविंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 67,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425956.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 67
     },
     {
       "chapter_number": 228,
@@ -2739,10 +2966,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe parārthatīrthayātrāphalakathanaṃ nāmāṣṭaviṃśatyadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे परार्थतीर्थयात्राफलकथनं नामाष्टविंशत्यधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 18,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425957.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 18
     },
     {
       "chapter_number": 229,
@@ -2751,10 +2979,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe mārkaṇḍeyayudhiṣṭhirasaṃvāde revākhaṇḍapaṭhanaśravaṇadānādiphalaśrutivarṇanaṃ nāmaikonatriṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे मार्कण्डेययुधिष्ठिरसंवादे रेवाखण्डपठनश्रवणदानादिफलश्रुतिवर्णनं नामैकोनत्रिंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 28,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425958.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 28
     },
     {
       "chapter_number": 230,
@@ -2763,10 +2992,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tīrthāvalikathanaṃ triṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे तीर्थावलिकथनं त्रिंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 113,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425959.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch221_230.jsonl",
+      "hindi_translated_verses": 113
     },
     {
       "chapter_number": 231,
@@ -2775,10 +3005,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe tīrthasaṃkhyāparigaṇanavarṇanaṃ nāmaikatriṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे तीर्थसंख्यापरिगणनवर्णनं नामैकत्रिंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 54,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425960.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch231_232.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch231_232.jsonl",
+      "hindi_translated_verses": 54
     },
     {
       "chapter_number": 232,
@@ -2787,10 +3018,11 @@
       "colophon_iast": "|| iti śrīskānde mahāpurāṇa ekāśītisāhasryāṃ saṃhitāyāṃ pañcama āvantyakhaṇḍe revākhaṇḍe revākhaṇḍasamāptirevākhaṇḍapustakadānādimāhātmyavarṇanaṃ nāma dvātriṃśadadhikadviśatatamo 'dhyāyaḥ ||",
       "colophon_devanagari": "॥ इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां पञ्चम आवन्त्यखण्डे रेवाखण्डे रेवाखण्डसमाप्तिरेवाखण्डपुस्तकदानादिमाहात्म्यवर्णनं नाम द्वात्रिंशदधिकद्विशततमो ऽध्यायः ॥",
       "total_verses_gretil": 54,
-      "hindi_ready": false,
+      "hindi_ready": true,
       "status": "sanskrit_only_pending_translation",
       "wisdomlib_url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425961.html",
-      "dataset_file": "data/chunks/narmada_purana_rkv_ch231_232.jsonl"
+      "dataset_file": "data/chunks/narmada_purana_rkv_ch231_232.jsonl",
+      "hindi_translated_verses": 54
     }
   ]
 }

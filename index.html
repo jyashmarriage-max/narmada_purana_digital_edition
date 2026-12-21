@@ -3,20 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>श्री नर्मदा पुराण (रेवा खण्ड) — Digital Sanskrit-Hindi Edition</title>
+  <!-- SEO_HEAD_START -->
+  <title>श्री नर्मदा पुराण (रेवा खण्ड) — संस्कृत एवं हिन्दी डिजिटल संस्करण</title>
+  <meta name="description" content="श्री नर्मदा पुराण (रेवा खण्ड) के सभी 232 अध्याय एवं 7,775 श्लोक मूल संस्कृत (देवनागरी व IAST) तथा सरल हिन्दी अनुवाद सहित पढ़ें, खोजें और साझा करें।" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="श्री नर्मदा पुराण (रेवा खण्ड)" />
+  <meta property="og:locale" content="hi_IN" />
+  <meta property="og:title" content="श्री नर्मदा पुराण (रेवा खण्ड) — संस्कृत एवं हिन्दी डिजिटल संस्करण" />
+  <meta property="og:description" content="श्री नर्मदा पुराण (रेवा खण्ड) के सभी 232 अध्याय एवं 7,775 श्लोक मूल संस्कृत (देवनागरी व IAST) तथा सरल हिन्दी अनुवाद सहित पढ़ें, खोजें और साझा करें।" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="श्री नर्मदा पुराण (रेवा खण्ड) — संस्कृत एवं हिन्दी डिजिटल संस्करण" />
+  <meta name="twitter:description" content="श्री नर्मदा पुराण (रेवा खण्ड) के सभी 232 अध्याय एवं 7,775 श्लोक मूल संस्कृत (देवनागरी व IAST) तथा सरल हिन्दी अनुवाद सहित पढ़ें, खोजें और साझा करें।" />
+  <!-- SEO_HEAD_END -->
+  <link rel="icon" href="/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-left">
       <button id="menuBtn" class="icon-btn" aria-label="Chapters">☰</button>
-      <div class="brand">
+      <a class="brand" href="/">
         <span class="brand-title">श्री नर्मदा पुराण</span>
         <span class="brand-sub">रेवा खण्ड (232 अध्याय · GRETIL RKV)</span>
-      </div>
+      </a>
     </div>
     <div class="topbar-controls">
       <select id="modeSelect" title="Reading Mode">
@@ -29,7 +42,6 @@
       <button id="fontUp" class="icon-btn" title="Increase font">A+</button>
       <button id="themeBtn" class="icon-btn" title="Switch Theme">◐</button>
       <button id="bookmarksBtn" class="pill-btn" title="Bookmarks">★ <span id="bmCount">0</span></button>
-      <button id="translateBtn" class="pill-btn" title="Hindi Translation Manager">अनुवाद</button>
       <button id="recensionBtn" class="pill-btn" title="Recension & Sources">स्रोत</button>
     </div>
   </header>
@@ -54,9 +66,9 @@
       <section id="chapterColophon" class="colophon-box"></section>
 
       <nav class="chapter-nav">
-        <button id="prevChapterBtn" class="nav-btn">← पिछला अध्याय</button>
+        <a id="prevChapterBtn" class="nav-btn" href="/">← पिछला अध्याय</a>
         <span id="progressLabel" class="progress-label"></span>
-        <button id="nextChapterBtn" class="nav-btn">अगला अध्याय →</button>
+        <a id="nextChapterBtn" class="nav-btn" href="/">अगला अध्याय →</a>
       </nav>
     </main>
   </div>
@@ -87,55 +99,39 @@
           <li><strong>236-अध्याय स्वामी ओंकारानन्द गिरि (होशंगाबाद, 1994):</strong> यह "ट्विन एडिशन" है जिसमें RKV के 232 अध्यायों के अन्त में <strong>4 अतिरिक्त अध्याय (233–236)</strong> तथा लखनऊ संस्करण का अलग 116-अध्याय रेवाखण्ड दोनों संकलित हैं। 236-अध्याय भाग ऑनलाइन डिजिटाइज्ड उपलब्ध नहीं है।</li>
           <li><strong>116-अध्याय वास्तविक स्कन्दपुराण रेवाखण्ड (RKS):</strong> यह एक पृथक् ग्रन्थ है; इसे 232/236-अध्याय परम्परा के साथ मिलाया नहीं गया है।</li>
         </ul>
-        <p><strong>हिन्दी अनुवाद स्थिति:</strong> अध्याय 1–10 (515 श्लोक) पूर्णतः संस्कृत से अनूदित (सरल भावार्थ एवं विस्तृत टिप्पणी सहित, जी. वी. टागरे के अंग्रेजी अनुवाद से क्रॉस-चेक्ड) हैं। अध्याय 11–232 का सम्पूर्ण मूल संस्कृत पाठ (देवनागरी + IAST) उपलब्ध है; शेष अध्यायों का स्वचालित बैच अनुवाद करने हेतु पैकेज में <code>scripts/translate_remaining_chapters.py</code> सम्मिलित है।</p>
+        <p><strong>हिन्दी अनुवाद स्थिति:</strong> संपूर्ण रेवा खण्ड — सभी 232 अध्याय (7,775 श्लोक) हिन्दी अनुवाद एवं सरल भावार्थ सहित पूर्णतः उपलब्ध हैं।</p>
       </div>
     </div>
   </div>
 
-  <!-- Hindi Translation Manager Modal -->
-  <div id="translateModal" class="modal hidden">
-    <div class="modal-card">
+  <!-- Share Verse Modal -->
+  <div id="shareModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-card share-modal-card">
       <div class="modal-head">
-        <h3>हिन्दी अनुवाद प्रबंधक (Hindi Translation)</h3>
-        <button class="icon-btn close-modal" data-close="translateModal">✕</button>
+        <h3 id="shareModalTitle">श्लोक साझा करें</h3>
+        <button class="icon-btn close-modal" data-close="shareModal" aria-label="बन्द करें">✕</button>
       </div>
-      <div class="modal-body translate-modal-body">
-        <div class="tr-summary">
-          <div class="tr-summary-row">
-            <span id="trProgressText">प्रगति लोड हो रही है...</span>
-            <span id="trPercentLabel" class="tr-pct">0%</span>
-          </div>
-          <div class="tr-bar-track">
-            <div id="trBarFill" class="tr-bar-fill" style="width: 0%;"></div>
-          </div>
-          <div id="trVerseText" class="tr-sub"></div>
+      <div class="modal-body share-modal-body">
+        <div id="sharePreview" class="share-preview"></div>
+        <div class="share-link-row">
+          <input id="shareUrlInput" type="text" readonly aria-label="श्लोक लिंक" />
+          <button id="shareCopyLinkBtn" class="nav-btn" type="button">लिंक कॉपी</button>
         </div>
-
-        <p class="tr-note">
-          वेबसाइट से किया गया अनुवाद चलते सर्वर पर तुरंत सहेजा जाता है, पर सर्वर रीस्टार्ट/रीडिप्लॉय होने पर अस्थायी रूप से रीसेट हो सकता है। स्थायी बैकअप के लिए नीचे से अनुवादित डेटा डाउनलोड करें।
-        </p>
-
-        <div class="tr-range-row">
-          <label>प्रारम्भ अध्याय: <input id="trStartInput" type="number" min="1" max="232" value="17" /></label>
-          <label>अन्तिम अध्याय: <input id="trEndInput" type="number" min="1" max="232" value="232" /></label>
+        <div class="share-actions">
+          <button id="shareCopyFullBtn" class="pill-btn" type="button">श्लोक सहित कॉपी करें</button>
+          <button id="shareNativeBtn" class="pill-btn hidden" type="button">अन्य ऐप से साझा करें</button>
+          <a id="shareWhatsAppLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">WhatsApp</a>
+          <a id="shareTelegramLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">Telegram</a>
+          <a id="shareXLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">X / Twitter</a>
         </div>
-
-        <div class="tr-actions">
-          <button id="trStartBatchBtn" class="nav-btn">बैच अनुवाद प्रारम्भ करें</button>
-          <button id="trStopBatchBtn" class="pill-btn" disabled>रोकें</button>
-          <button id="trCurrentChBtn" class="pill-btn">वर्तमान अध्याय अनुवादित करें</button>
-          <button id="trExportBtn" class="pill-btn" title="Download all translated chapters as JSON">बैकअप डाउनलोड करें</button>
-        </div>
-
-        <div id="trJobStatus" class="tr-status-box hidden"></div>
-        <div id="trErrorBox" class="tr-error-box hidden"></div>
       </div>
     </div>
   </div>
 
+  <div id="toastMsg" class="toast hidden" role="status" aria-live="polite"></div>
   <div id="sidebarBackdrop" class="backdrop hidden"></div>
 
-  <script src="data/chapters_index.js"></script>
-  <script src="app.js"></script>
+  <script src="/data/chapters_index.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>
