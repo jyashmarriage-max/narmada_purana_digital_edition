@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""
-Unattended Checkpointed Batch Translator for Project Narmada Purana (Chapters 11–232).
+"""Unattended Checkpointed Batch Translator for Project Narmada Purana (Chapters 11–232).
 
 Translates all pending chapters (hindi_translation == null) in 10-chapter JSONL chunks
 using the Gemini API with automatic exponential backoff on rate limits, saving progress
@@ -11,7 +10,6 @@ Usage:
     export GEMINI_API_KEY="your_api_key_here"
     python3 scripts/translate_remaining_chapters.py --start 11 --end 232
 """
-
 import argparse
 import json
 import os
@@ -47,11 +45,16 @@ def chunk_path_for(ch_num: int) -> Path:
 
 def translate_batch(client, model_name: str, batch_verses: list) -> dict:
     payload = [
-        {"verse_number": v["verse_number"], "sanskrit_devanagari": v["sanskrit_devanagari"], "sanskrit_iast": v["sanskrit_iast"]}
+        {
+            "verse_number": v["verse_number"],
+            "sanskrit_devanagari": v["sanskrit_devanagari"],
+            "sanskrit_iast": v["sanskrit_iast"],
+        }
         for v in batch_verses
     ]
-    prompt = "Translate these Sanskrit verses into Hindi JSON:
-" + json.dumps(payload, ensure_ascii=False)
+    prompt = "Translate these Sanskrit verses into Hindi JSON:\n" + json.dumps(
+        payload, ensure_ascii=False
+    )
     for attempt in range(8):
         try:
             resp = client.models.generate_content(
@@ -60,7 +63,6 @@ def translate_batch(client, model_name: str, batch_verses: list) -> dict:
                 config=types.GenerateContentConfig(
                     system_instruction=SYSTEM_PROMPT,
                     response_mime_type="application/json",
-                    temperature=0.2,
                 ),
             )
             arr = json.loads(resp.text)
@@ -74,10 +76,18 @@ def translate_batch(client, model_name: str, batch_verses: list) -> dict:
 
 def rebuild_frontend_chapter(ch_num: int, ch_verses: list, ch_meta: dict):
     padded = f"{ch_num:03d}"
-    js_obj = {"meta": ch_meta, "verses": ch_verses}
+    frontend_meta = {
+        "chapter_number": ch_meta["chapter_number"],
+        "title_dev": ch_meta["chapter_title_sanskrit"],
+        "title_iast": ch_meta["chapter_title_iast"],
+        "total_verses": ch_meta["total_verses_gretil"],
+        "hindi_ready": ch_meta["hindi_ready"],
+        "colophon_devanagari": ch_meta.get("colophon_devanagari", ""),
+        "wisdomlib_url": ch_meta.get("wisdomlib_url", ""),
+    }
+    js_obj = {"meta": frontend_meta, "verses": ch_verses}
     (CH_JS_DIR / f"ch_{padded}.js").write_text(
-        f"window.NARMADA_CH_{padded} = " + json.dumps(js_obj, ensure_ascii=False) + ";
-",
+        f"window.NARMADA_CH_{padded} = " + json.dumps(js_obj, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
 
@@ -87,7 +97,7 @@ def main():
     ap.add_argument("--start", type=int, default=11)
     ap.add_argument("--end", type=int, default=232)
     ap.add_argument("--batch-size", type=int, default=25)
-    ap.add_argument("--model", type=str, default="gemini-2.5-flash")
+    ap.add_argument("--model", type=str, default="gemini-helium")
     args = ap.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -100,7 +110,11 @@ def main():
 
     for ch_num in range(args.start, args.end + 1):
         cpath = chunk_path_for(ch_num)
-        all_rows = [json.loads(l) for l in cpath.read_text(encoding="utf-8").splitlines() if l.strip()]
+        all_rows = [
+            json.loads(l)
+            for l in cpath.read_text(encoding="utf-8").splitlines()
+            if l.strip()
+        ]
         ch_rows = [r for r in all_rows if r["chapter_number"] == ch_num]
         pending = [r for r in ch_rows if not r.get("hindi_translation")]
         if not pending:
@@ -119,23 +133,36 @@ def main():
                         "saral_bhavartha": item.get("saral_bhavartha"),
                         "vistrit_tippani": item.get("vistrit_tippani"),
                     }
-                    row["translator"] = f"AI-generated ({args.model}, direct from GRETIL RKV Sanskrit)"
+                    row["translator"] = (
+                        f"AI-generated ({args.model}, direct from GRETIL RKV Sanskrit)"
+                    )
                     row["verification_status"] = "needs_review"
             time.sleep(1.5)
 
-        # Checkpoint chunk JSONL immediately
         with open(cpath, "w", encoding="utf-8") as f:
             for r in all_rows:
-                f.write(json.dumps(r, ensure_ascii=False) + "
-")
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-        # Update metadata and frontend chapter JS
         cm = meta_by_ch[ch_num]
         cm["hindi_ready"] = all(bool(r.get("hindi_translation")) for r in ch_rows)
-        cm["status"] = "processed_needs_review" if cm["hindi_ready"] else "sanskrit_only_pending_translation"
+        cm["status"] = (
+            "processed_needs_review"
+            if cm["hindi_ready"]
+            else "sanskrit_only_pending_translation"
+        )
         rebuild_frontend_chapter(ch_num, ch_rows, cm)
 
-        META_CH.write_text(json.dumps(meta_doc, ensure_ascii=False, indent=2), encoding="utf-8")
+        done_chs = [c for c in meta_doc["chapters"] if c.get("hindi_ready")]
+        total_v = sum(c.get("total_verses_gretil", 0) for c in meta_doc["chapters"])
+        done_v = sum(c.get("total_verses_gretil", 0) for c in done_chs)
+        meta_doc["chapters_with_hindi_translation"] = len(done_chs)
+        meta_doc["chapters_pending_hindi_translation"] = len(meta_doc["chapters"]) - len(done_chs)
+        meta_doc["verses_with_hindi_translation"] = done_v
+        meta_doc["verses_pending_hindi_translation"] = max(0, total_v - done_v)
+
+        META_CH.write_text(
+            json.dumps(meta_doc, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
         index_list = [
             {
                 "chapter_number": c["chapter_number"],
@@ -147,8 +174,9 @@ def main():
             for c in meta_doc["chapters"]
         ]
         INDEX_JS.write_text(
-            "window.NARMADA_CHAPTERS_INDEX = " + json.dumps(index_list, ensure_ascii=False) + ";
-",
+            "window.NARMADA_CHAPTERS_INDEX = "
+            + json.dumps(index_list, ensure_ascii=False)
+            + ";\n",
             encoding="utf-8",
         )
         print(f"Ch {ch_num:3d}: saved & frontend updated.")

@@ -315,3 +315,119 @@ body {
   .sidebar.open { transform: translateX(0); }
   .reader { padding: 0.9rem 0.75rem 2.5rem; }
 }
+
+.chapter-translate-row {
+  margin-top: 0.85rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.chapter-translate-row .tr-inline-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.chapter-translate-row .tr-inline-error {
+  font-size: 0.82rem;
+  color: #b42318;
+}
+[data-theme="dark"] .chapter-translate-row .tr-inline-error {
+  color: #f97066;
+}
+
+.translate-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.tr-summary {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+}
+.tr-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+.tr-pct {
+  color: var(--accent);
+}
+.tr-bar-track {
+  width: 100%;
+  height: 10px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.tr-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+.tr-sub {
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.tr-note {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.tr-range-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  font-size: 0.86rem;
+}
+.tr-range-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tr-range-row input {
+  width: 78px;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+}
+.tr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.tr-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.tr-status-box {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.84rem;
+  white-space: pre-line;
+}
+.tr-error-box {
+  background: #fef3f2;
+  border: 1px solid #f04438;
+  color: #b42318;
+  border-radius: 8px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.84rem;
+}
+[data-theme="dark"] .tr-error-box {
+  background: #3a1a18;
+  color: #fda29b;
+  border-color: #d92d20;
+}
+
