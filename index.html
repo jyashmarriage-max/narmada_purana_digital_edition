@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="sepia">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>श्री नर्मदा पुराण (रेवा खण्ड) — Digital Sanskrit-Hindi Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menuBtn" class="icon-btn" aria-label="Chapters">☰</button>
+      <div class="brand">
+        <span class="brand-title">श्री नर्मदा पुराण</span>
+        <span class="brand-sub">रेवा खण्ड (232 अध्याय · GRETIL RKV)</span>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <select id="modeSelect" title="Reading Mode">
+        <option value="both">संस्कृत + हिन्दी</option>
+        <option value="sanskrit">केवल संस्कृत</option>
+        <option value="hindi">केवल हिन्दी</option>
+      </select>
+      <button id="iastToggle" class="pill-btn" title="Toggle IAST">IAST</button>
+      <button id="fontDown" class="icon-btn" title="Decrease font">A-</button>
+      <button id="fontUp" class="icon-btn" title="Increase font">A+</button>
+      <button id="themeBtn" class="icon-btn" title="Switch Theme">◐</button>
+      <button id="bookmarksBtn" class="pill-btn" title="Bookmarks">★ <span id="bmCount">0</span></button>
+      <button id="recensionBtn" class="pill-btn" title="Recension & Sources">स्रोत</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-search">
+        <input id="chapterFilter" type="search" placeholder="अध्याय खोजें (1–232)..." />
+      </div>
+      <div class="sidebar-stats" id="sidebarStats"></div>
+      <nav id="chapterList" class="chapter-list"></nav>
+    </aside>
+
+    <main class="reader">
+      <div class="search-bar">
+        <input id="verseSearch" type="search" placeholder="वर्तमान अध्याय में संस्कृत / हिन्दी / IAST खोजें..." />
+        <span id="searchInfo" class="search-info"></span>
+      </div>
+
+      <section id="chapterHeader" class="chapter-header"></section>
+      <div id="versesContainer" class="verses-container"></div>
+      <section id="chapterColophon" class="colophon-box"></section>
+
+      <nav class="chapter-nav">
+        <button id="prevChapterBtn" class="nav-btn">← पिछला अध्याय</button>
+        <span id="progressLabel" class="progress-label"></span>
+        <button id="nextChapterBtn" class="nav-btn">अगला अध्याय →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Bookmarks Modal -->
+  <div id="bookmarksModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>बुकमार्क किए गए श्लोक (Bookmarks)</h3>
+        <button class="icon-btn close-modal" data-close="bookmarksModal">✕</button>
+      </div>
+      <div id="bookmarksList" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Recension & Sources Modal -->
+  <div id="recensionModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>पाठ-परम्परा एवं स्रोत विवरण (Recensions &amp; Sources)</h3>
+        <button class="icon-btn close-modal" data-close="recensionModal">✕</button>
+      </div>
+      <div class="modal-body recension-info">
+        <p><strong>प्राथमिक संस्कृत स्रोत:</strong> GRETIL <code>RKV</code> — वेंकटेश्वर स्टीम प्रेस (मुम्बई, 1910) / नाग पब्लिशर्स पुनर्मुद्रण (दिल्ली, 1986), <strong>232 अध्याय (7,776 श्लोक)</strong>। डिजिटाइजेशन: Jürgen Neuß एवं Oliver Hellwig (Freie Universität Berlin), लाइसेंस: CC BY-NC-SA 4.0।</p>
+        <p><strong>232 बनाम 236 बनाम 116 अध्याय पाठ-तुलना (Jürgen Neuß, Brill 2012):</strong></p>
+        <ul>
+          <li><strong>232-अध्याय वेंकटेश्वर प्रेस (RKV):</strong> पाण्डुलिपि साक्ष्यों के अनुसार यह मूलतः वायुपुराण का रेवाखण्ड है जो 1910 के मुद्रण में स्कन्दपुराण (आवन्त्यखण्ड 5.3) में सम्मिलित हुआ।</li>
+          <li><strong>236-अध्याय स्वामी ओंकारानन्द गिरि (होशंगाबाद, 1994):</strong> यह "ट्विन एडिशन" है जिसमें RKV के 232 अध्यायों के अन्त में <strong>4 अतिरिक्त अध्याय (233–236)</strong> तथा लखनऊ संस्करण का अलग 116-अध्याय रेवाखण्ड दोनों संकलित हैं। 236-अध्याय भाग ऑनलाइन डिजिटाइज्ड उपलब्ध नहीं है।</li>
+          <li><strong>116-अध्याय वास्तविक स्कन्दपुराण रेवाखण्ड (RKS):</strong> यह एक पृथक् ग्रन्थ है; इसे 232/236-अध्याय परम्परा के साथ मिलाया नहीं गया है।</li>
+        </ul>
+        <p><strong>हिन्दी अनुवाद स्थिति:</strong> अध्याय 1–10 (515 श्लोक) पूर्णतः संस्कृत से अनूदित (सरल भावार्थ एवं विस्तृत टिप्पणी सहित, जी. वी. टागरे के अंग्रेजी अनुवाद से क्रॉस-चेक्ड) हैं। अध्याय 11–232 का सम्पूर्ण मूल संस्कृत पाठ (देवनागरी + IAST) उपलब्ध है; शेष अध्यायों का स्वचालित बैच अनुवाद करने हेतु पैकेज में <code>scripts/translate_remaining_chapters.py</code> सम्मिलित है।</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="sidebarBackdrop" class="backdrop hidden"></div>
+
+  <script src="data/chapters_index.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
