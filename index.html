@@ -1,8 +1,23 @@
 <!DOCTYPE html>
-<html lang="hi" data-theme="sepia">
+<html lang="hi" data-theme="light" data-scholarly="off">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('np_theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+        if (localStorage.getItem('np_scholarly_notes') === '1') {
+          document.documentElement.setAttribute('data-scholarly', 'on');
+        }
+      } catch (e) {}
+    })();
+  </script>
   <!-- SEO_HEAD_START -->
   <title>श्री नर्मदा पुराण (रेवा खण्ड) — संस्कृत एवं हिन्दी डिजिटल संस्करण</title>
   <meta name="description" content="श्री नर्मदा पुराण (रेवा खण्ड) के सभी 232 अध्याय एवं 7,775 श्लोक मूल संस्कृत (देवनागरी व IAST) तथा सरल हिन्दी अनुवाद सहित पढ़ें, खोजें और साझा करें।" />
@@ -17,82 +32,250 @@
   <meta name="twitter:description" content="श्री नर्मदा पुराण (रेवा खण्ड) के सभी 232 अध्याय एवं 7,775 श्लोक मूल संस्कृत (देवनागरी व IAST) तथा सरल हिन्दी अनुवाद सहित पढ़ें, खोजें और साझा करें।" />
   <!-- SEO_HEAD_END -->
   <link rel="icon" href="/favicon.ico" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" role="banner">
     <div class="topbar-left">
-      <button id="menuBtn" class="icon-btn" aria-label="Chapters">☰</button>
+      <button id="menuBtn" class="icon-btn" type="button" aria-label="अध्याय सूची खोलें या बन्द करें" aria-controls="sidebar" aria-expanded="true" title="अध्याय सूची (Sidebar)">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="14" y2="17" />
+        </svg>
+      </button>
       <a class="brand" href="/">
         <span class="brand-title">श्री नर्मदा पुराण</span>
-        <span class="brand-sub">रेवा खण्ड (232 अध्याय · GRETIL RKV)</span>
+        <span class="brand-sub">रेवा खण्ड · 232 अध्याय</span>
       </a>
     </div>
-    <div class="topbar-controls">
-      <select id="modeSelect" title="Reading Mode">
-        <option value="both">संस्कृत + हिन्दी</option>
-        <option value="sanskrit">केवल संस्कृत</option>
-        <option value="hindi">केवल हिन्दी</option>
-      </select>
-      <button id="iastToggle" class="pill-btn" title="Toggle IAST">IAST</button>
-      <button id="fontDown" class="icon-btn" title="Decrease font">A-</button>
-      <button id="fontUp" class="icon-btn" title="Increase font">A+</button>
-      <button id="themeBtn" class="icon-btn" title="Switch Theme">◐</button>
-      <button id="bookmarksBtn" class="pill-btn" title="Bookmarks">★ <span id="bmCount">0</span></button>
-      <button id="recensionBtn" class="pill-btn" title="Recension & Sources">स्रोत</button>
+
+    <div class="topbar-controls" role="toolbar" aria-label="पठन विकल्प">
+      <div class="select-wrap topbar-desktop-only">
+        <select id="modeSelect" aria-label="पठन भाषा चुनें" title="पठन भाषा">
+          <option value="both">संस्कृत + हिन्दी</option>
+          <option value="sanskrit">केवल संस्कृत</option>
+          <option value="hindi">केवल हिन्दी</option>
+        </select>
+        <svg class="select-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </div>
+
+      <button id="iastToggle" class="ctrl-btn iast-pill topbar-desktop-only" type="button" aria-pressed="false" title="IAST लिप्यन्तरण दिखाएँ या छिपाएँ">IAST</button>
+
+      <div class="stepper-group topbar-desktop-only" role="group" aria-label="फ़ॉन्ट आकार">
+        <button id="fontDown" class="stepper-btn" type="button" title="फ़ॉन्ट छोटा करें" aria-label="फ़ॉन्ट छोटा करें">A-</button>
+        <span class="stepper-divider" aria-hidden="true"></span>
+        <button id="fontUp" class="stepper-btn" type="button" title="फ़ॉन्ट बड़ा करें" aria-label="फ़ॉन्ट बड़ा करें">A+</button>
+      </div>
+
+      <button id="themeBtn" class="icon-btn topbar-mobile-hide" type="button" aria-label="डार्क या लाइट थीम बदलें" title="थीम बदलें">
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5" />
+          <line x1="12" y1="2.5" x2="12" y2="5" />
+          <line x1="12" y1="19" x2="12" y2="21.5" />
+          <line x1="4.93" y1="4.93" x2="6.7" y2="6.7" />
+          <line x1="17.3" y1="17.3" x2="19.07" y2="19.07" />
+          <line x1="2.5" y1="12" x2="5" y2="12" />
+          <line x1="19" y1="12" x2="21.5" y2="12" />
+          <line x1="4.93" y1="19.07" x2="6.7" y2="17.3" />
+          <line x1="17.3" y1="6.7" x2="19.07" y2="4.93" />
+        </svg>
+      </button>
+
+      <button id="bookmarksBtn" class="ctrl-btn bookmarks-btn" type="button" title="सहेजे गए श्लोक" aria-label="सहेजे गए श्लोक">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        </svg>
+        <span id="bmCount" class="tabular-nums">0</span>
+      </button>
+
+      <div class="display-menu-wrap">
+        <button id="displayMenuBtn" class="icon-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="displayPopover" title="प्रदर्शन और स्रोत विकल्प" aria-label="प्रदर्शन और स्रोत विकल्प">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <circle cx="9" cy="6" r="2" fill="var(--surface)" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <circle cx="15" cy="12" r="2" fill="var(--surface)" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+            <circle cx="10" cy="18" r="2" fill="var(--surface)" />
+          </svg>
+        </button>
+
+        <div id="displayPopover" class="display-popover hidden" role="menu" aria-label="प्रदर्शन एवं अध्ययन विकल्प">
+          <div class="popover-section popover-mobile-only">
+            <div class="popover-label">पठन भाषा</div>
+            <div class="segmented-row" role="group" aria-label="पठन भाषा">
+              <button type="button" class="seg-opt" data-mode-opt="both">दोनों</button>
+              <button type="button" class="seg-opt" data-mode-opt="sanskrit">संस्कृत</button>
+              <button type="button" class="seg-opt" data-mode-opt="hindi">हिन्दी</button>
+            </div>
+          </div>
+
+          <div class="popover-section popover-mobile-only">
+            <div class="popover-row">
+              <span class="popover-title">फ़ॉन्ट आकार</span>
+              <div class="stepper-group">
+                <button id="fontDownMobile" class="stepper-btn" type="button" aria-label="फ़ॉन्ट छोटा करें">A-</button>
+                <span class="stepper-divider" aria-hidden="true"></span>
+                <button id="fontUpMobile" class="stepper-btn" type="button" aria-label="फ़ॉन्ट बड़ा करें">A+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="popover-section popover-mobile-only">
+            <label class="popover-switch-row" for="iastSwitchMobile">
+              <span>
+                <span class="popover-title">IAST लिप्यन्तरण</span>
+                <span class="popover-desc">रोमन लिपि में संस्कृत उच्चारण</span>
+              </span>
+              <input id="iastSwitchMobile" type="checkbox" class="switch-input" />
+              <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+            </label>
+          </div>
+
+          <div class="popover-section popover-mobile-theme-only">
+            <label class="popover-switch-row" for="themeSwitchMobile">
+              <span>
+                <span class="popover-title">डार्क मोड</span>
+                <span class="popover-desc">रात्रिकालीन चारकोल थीम</span>
+              </span>
+              <input id="themeSwitchMobile" type="checkbox" class="switch-input" />
+              <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+            </label>
+          </div>
+
+          <div class="popover-divider popover-mobile-only" aria-hidden="true"></div>
+
+          <div class="popover-section">
+            <div class="popover-label">अध्ययन विकल्प</div>
+            <label class="popover-switch-row" for="scholarlyToggle">
+              <span>
+                <span class="popover-title">विस्तृत टिप्पणी व पाठान्तर</span>
+                <span class="popover-desc">अतिरिक्त शोध-टिप्पणियाँ (डिफ़ॉल्ट रूप से छिपी)</span>
+              </span>
+              <input id="scholarlyToggle" type="checkbox" class="switch-input" />
+              <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+            </label>
+          </div>
+
+          <div class="popover-divider" aria-hidden="true"></div>
+
+          <div class="popover-section popover-links">
+            <button id="recensionBtn" class="popover-link-btn" type="button" role="menuitem">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+              <span>पाठ-परम्परा एवं स्रोत</span>
+            </button>
+            <a class="popover-link-btn" href="/chapters" role="menuitem">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+              </svg>
+              <span>सभी 232 अध्याय सूची</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reading-progress-track" aria-hidden="false">
+      <div id="readingProgressBar" class="reading-progress-bar" role="progressbar" aria-label="पृष्ठ पठन प्रगति" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
     </div>
   </header>
 
-  <div class="layout">
-    <aside id="sidebar" class="sidebar">
-      <div class="sidebar-search">
-        <input id="chapterFilter" type="search" placeholder="अध्याय खोजें (1–232)..." />
+  <div id="appLayout" class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="अध्याय अनुक्रमणिका">
+      <div class="sidebar-head">
+        <div class="search-field">
+          <svg class="search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+          <input id="chapterFilter" type="search" placeholder="अध्याय खोजें (1–232 / English / ગુજરાતી)..." aria-label="अध्याय खोजें" />
+        </div>
+        <div class="sidebar-stats tabular-nums" id="sidebarStats"></div>
       </div>
-      <div class="sidebar-stats" id="sidebarStats"></div>
-      <nav id="chapterList" class="chapter-list"></nav>
+      <nav id="chapterList" class="chapter-list" aria-label="अध्याय सूची"></nav>
     </aside>
 
-    <main class="reader">
-      <div class="search-bar">
-        <input id="verseSearch" type="search" placeholder="वर्तमान अध्याय में संस्कृत / हिन्दी / IAST खोजें..." />
-        <span id="searchInfo" class="search-info"></span>
+    <main class="reader" id="readerMain">
+      <div id="resumePill" class="resume-pill hidden" role="status" aria-live="polite">
+        <button id="resumeJumpBtn" class="resume-pill-btn" type="button">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><polyline points="12 5 19 12 12 19"/></svg>
+          <span id="resumePillText">जारी रखें</span>
+        </button>
+        <button id="resumeDismissBtn" class="resume-pill-close" type="button" aria-label="हटाएँ" title="हटाएँ">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
 
       <section id="chapterHeader" class="chapter-header"></section>
+
+      <div class="search-bar" role="search">
+        <div class="search-field reader-search-field">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+          <input id="verseSearch" type="search" placeholder="खोजें: संस्कृत / English / ગુજરાતી / IAST..." aria-label="वर्तमान अध्याय में खोजें" />
+          <kbd class="search-kbd" aria-hidden="true">⌘K</kbd>
+        </div>
+        <span id="searchInfo" class="search-info tabular-nums" aria-live="polite"></span>
+      </div>
+
       <div id="versesContainer" class="verses-container"></div>
       <section id="chapterColophon" class="colophon-box"></section>
 
-      <nav class="chapter-nav">
-        <a id="prevChapterBtn" class="nav-btn" href="/">← पिछला अध्याय</a>
-        <span id="progressLabel" class="progress-label"></span>
-        <a id="nextChapterBtn" class="nav-btn" href="/">अगला अध्याय →</a>
+      <nav class="chapter-nav" aria-label="अध्याय नेविगेशन">
+        <a id="prevChapterBtn" class="nav-btn nav-btn-secondary" href="/">← पिछला अध्याय</a>
+        <span id="progressLabel" class="progress-label tabular-nums"></span>
+        <a id="nextChapterBtn" class="nav-btn nav-btn-primary" href="/">अगला अध्याय →</a>
       </nav>
     </main>
   </div>
 
+  <button id="backToTopBtn" class="back-to-top hidden" type="button" aria-label="शीर्ष पर लौटें" title="शीर्ष पर लौटें">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
   <!-- Bookmarks Modal -->
-  <div id="bookmarksModal" class="modal hidden">
+  <div id="bookmarksModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bookmarksModalTitle">
     <div class="modal-card">
       <div class="modal-head">
-        <h3>बुकमार्क किए गए श्लोक (Bookmarks)</h3>
-        <button class="icon-btn close-modal" data-close="bookmarksModal">✕</button>
+        <h3 id="bookmarksModalTitle">सहेजे गए श्लोक</h3>
+        <button class="icon-btn close-modal" data-close="bookmarksModal" aria-label="बन्द करें">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
       </div>
       <div id="bookmarksList" class="modal-body"></div>
     </div>
   </div>
 
   <!-- Recension & Sources Modal -->
-  <div id="recensionModal" class="modal hidden">
+  <div id="recensionModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="recensionModalTitle">
     <div class="modal-card">
       <div class="modal-head">
-        <h3>पाठ-परम्परा एवं स्रोत विवरण (Recensions &amp; Sources)</h3>
-        <button class="icon-btn close-modal" data-close="recensionModal">✕</button>
+        <h3 id="recensionModalTitle">पाठ-परम्परा एवं स्रोत विवरण</h3>
+        <button class="icon-btn close-modal" data-close="recensionModal" aria-label="बन्द करें">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
       </div>
       <div class="modal-body recension-info">
-        <p><strong>प्राथमिक संस्कृत स्रोत:</strong> GRETIL <code>RKV</code> — वेंकटेश्वर स्टीम प्रेस (मुम्बई, 1910) / नाग पब्लिशर्स पुनर्मुद्रण (दिल्ली, 1986), <strong>232 अध्याय (7,776 श्लोक)</strong>। डिजिटाइजेशन: Jürgen Neuß एवं Oliver Hellwig (Freie Universität Berlin), लाइसेंस: CC BY-NC-SA 4.0।</p>
+        <p><strong>प्राथमिक संस्कृत स्रोत:</strong> GRETIL <code>RKV</code> — वेंकटेश्वर स्टीम प्रेस (मुम्बई, 1910) / नाग पब्लिशर्स पुनर्मुद्रण (दिल्ली, 1986), <strong>232 अध्याय (7,775 श्लोक)</strong>। डिजिटाइजेशन: Jürgen Neuß एवं Oliver Hellwig (Freie Universität Berlin), लाइसेंस: CC BY-NC-SA 4.0।</p>
         <p><strong>232 बनाम 236 बनाम 116 अध्याय पाठ-तुलना (Jürgen Neuß, Brill 2012):</strong></p>
         <ul>
           <li><strong>232-अध्याय वेंकटेश्वर प्रेस (RKV):</strong> पाण्डुलिपि साक्ष्यों के अनुसार यह मूलतः वायुपुराण का रेवाखण्ड है जो 1910 के मुद्रण में स्कन्दपुराण (आवन्त्यखण्ड 5.3) में सम्मिलित हुआ।</li>
@@ -109,21 +292,63 @@
     <div class="modal-card share-modal-card">
       <div class="modal-head">
         <h3 id="shareModalTitle">श्लोक साझा करें</h3>
-        <button class="icon-btn close-modal" data-close="shareModal" aria-label="बन्द करें">✕</button>
+        <button class="icon-btn close-modal" data-close="shareModal" aria-label="बन्द करें">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
       </div>
       <div class="modal-body share-modal-body">
         <div id="sharePreview" class="share-preview"></div>
         <div class="share-link-row">
           <input id="shareUrlInput" type="text" readonly aria-label="श्लोक लिंक" />
-          <button id="shareCopyLinkBtn" class="nav-btn" type="button">लिंक कॉपी</button>
+          <button id="shareCopyLinkBtn" class="nav-btn nav-btn-primary" type="button">लिंक कॉपी</button>
         </div>
         <div class="share-actions">
-          <button id="shareCopyFullBtn" class="pill-btn" type="button">श्लोक सहित कॉपी करें</button>
-          <button id="shareNativeBtn" class="pill-btn hidden" type="button">अन्य ऐप से साझा करें</button>
-          <a id="shareWhatsAppLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">WhatsApp</a>
-          <a id="shareTelegramLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">Telegram</a>
-          <a id="shareXLink" class="pill-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">X / Twitter</a>
+          <button id="shareCopyFullBtn" class="ctrl-btn" type="button">श्लोक सहित कॉपी करें</button>
+          <button id="shareNativeBtn" class="ctrl-btn hidden" type="button">अन्य ऐप से साझा करें</button>
+          <a id="shareWhatsAppLink" class="ctrl-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">WhatsApp</a>
+          <a id="shareTelegramLink" class="ctrl-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">Telegram</a>
+          <a id="shareXLink" class="ctrl-btn share-link-btn" target="_blank" rel="noopener noreferrer" href="#">X / Twitter</a>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chapter 1 Audio Mini-Player (Hidden by default; strictly scoped to Chapter 1) -->
+  <div id="audioMiniPlayer" class="audio-mini-player hidden" role="region" aria-label="अध्याय 1 ऑडियो प्लेयर">
+    <div id="audioNoticeRow" class="audio-notice-row hidden" role="status" aria-live="polite">
+      <span id="audioStatusMsg" class="audio-status-msg"></span>
+      <button id="audioFallbackTtsBtn" class="audio-fallback-btn hidden" type="button">ब्राउज़र आवाज़ में सुनें</button>
+    </div>
+    <div class="audio-player-main">
+      <button id="audioPlayPauseBtn" class="audio-play-btn" type="button" aria-label="चलाएँ" title="चलाएँ / रोकें">
+        <svg class="audio-icon-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <polygon points="7,5 19,12 7,19" />
+        </svg>
+        <svg class="audio-icon-pause hidden" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <rect x="6" y="5" width="4" height="14" rx="1" />
+          <rect x="14" y="5" width="4" height="14" rx="1" />
+        </svg>
+      </button>
+
+      <div class="audio-center">
+        <div class="audio-title-row">
+          <span id="audioTitle" class="audio-title">अध्याय 1 · हिन्दी अनुवाद</span>
+          <span id="audioModeBadge" class="audio-mode-badge hidden">ब्राउज़र आवाज़</span>
+        </div>
+        <div class="audio-progress-row">
+          <input id="audioSeekBar" class="audio-seek-bar" type="range" min="0" max="1000" value="0" step="1" aria-label="ऑडियो स्थिति" />
+          <span id="audioTimeLabel" class="audio-time tabular-nums">00:00 / 00:00</span>
+        </div>
+      </div>
+
+      <div class="audio-right">
+        <button id="audioSpeedBtn" class="audio-speed-btn tabular-nums" type="button" aria-label="ऑडियो गति बदलें" title="ऑडियो गति">1x</button>
+        <button id="audioCloseBtn" class="audio-close-btn" type="button" aria-label="ऑडियो रोकें और बन्द करें" title="बन्द करें">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
       </div>
     </div>
   </div>
@@ -132,6 +357,7 @@
   <div id="sidebarBackdrop" class="backdrop hidden"></div>
 
   <script src="/data/chapters_index.js"></script>
+  <script src="/data/audio_ch1.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>

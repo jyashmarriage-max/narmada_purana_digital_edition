@@ -62,6 +62,7 @@ const INDEX_TEMPLATE = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8
 
 // Static app assets (restricted so server.js / package.json / dotfiles are never exposed)
 app.use('/data', express.static(DATA_DIR, { dotfiles: 'ignore' }));
+app.use('/audio', express.static(path.join(PUBLIC_DIR, 'audio'), { dotfiles: 'ignore' }));
 
 app.get('/styles.css', (_req, res) => {
   res.sendFile(path.join(__dirname, 'styles.css'));

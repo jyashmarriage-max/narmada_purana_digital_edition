@@ -2,5 +2,7 @@
   "name": "Shri Narmada Purana Digital Edition",
   "description": "Responsive Sanskrit-Hindi digital reader for the 232-chapter Reva Khanda (GRETIL RKV) with shareable verse links, auto-resume reading state, SSR SEO, IAST toggle, search, bookmarks, and themes.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

@@ -109,27 +109,35 @@ export function buildVersesSitemapXml(baseUrl, metaDoc, startCh, endCh) {
 function buildSidebarLinksHtml(indexList, activeChapter) {
   return indexList.map((ch) => {
     const active = ch.chapter_number === activeChapter ? ' active' : '';
-    const badgeClass = ch.hindi_ready ? 'done' : 'pending';
-    const badgeLabel = ch.hindi_ready ? 'हिन्दी' : `${ch.total_verses} श्लोक`;
-    return `<a class="ch-item${active}" href="/chapter/${ch.chapter_number}" data-ch="${ch.chapter_number}"><span class="ch-item-title">${ch.chapter_number}. ${escapeHtml(ch.title_dev)}</span><span class="ch-badge ${badgeClass}">${escapeHtml(badgeLabel)}</span></a>`;
+    return `<a class="ch-item${active}" href="/chapter/${ch.chapter_number}" data-ch="${ch.chapter_number}" title="अध्याय ${ch.chapter_number}: ${escapeHtml(ch.title_dev)}"><span class="ch-item-num">${ch.chapter_number}</span><span class="ch-item-title">${escapeHtml(ch.title_dev)}</span><span class="ch-item-count">${ch.total_verses}</span></a>`;
   }).join('');
 }
 
 function buildVerseCardHtml(verse, chNum, isTargeted, totalVerses) {
   const vNum = verse.verse_number;
   const targetedClass = isTargeted ? ' verse-targeted' : '';
-  const altHtml = Array.isArray(verse.alternative_readings) && verse.alternative_readings.length
-    ? `<div class="verse-footer"><span>पाठान्तर: ${escapeHtml(verse.alternative_readings.join(' | '))}</span></div>`
+  const tippaniText = verse.hindi_explanation?.vistrit_tippani || '';
+  const altList = Array.isArray(verse.alternative_readings) && verse.alternative_readings.length
+    ? verse.alternative_readings
+    : null;
+
+  const scholarlyHtml = (tippaniText || altList)
+    ? `<div class="scholarly-notes">${
+        tippaniText
+          ? `<div class="tippani-block"><span class="block-label">विस्तृत टिप्पणी</span>${escapeHtml(tippaniText)}</div>`
+          : ''
+      }${
+        altList
+          ? `<div class="alt-readings-block"><span class="block-label">पाठान्तर</span>${escapeHtml(altList.join(' · '))}</div>`
+          : ''
+      }</div>`
     : '';
 
   const translationHtml = verse.hindi_translation
     ? [
-        `<div class="hindi-block"><span class="label-tag">हिन्दी अनुवाद:</span> ${escapeHtml(verse.hindi_translation)}</div>`,
+        `<div class="hindi-block"><span class="block-label">हिन्दी अनुवाद</span>${escapeHtml(verse.hindi_translation)}</div>`,
         verse.hindi_explanation?.saral_bhavartha
-          ? `<div class="bhavartha-block"><span class="label-tag">सरल भावार्थ:</span> ${escapeHtml(verse.hindi_explanation.saral_bhavartha)}</div>`
-          : '',
-        verse.hindi_explanation?.vistrit_tippani
-          ? `<div class="tippani-block"><span class="label-tag">विस्तृत टिप्पणी:</span> ${escapeHtml(verse.hindi_explanation.vistrit_tippani)}</div>`
+          ? `<div class="bhavartha-block"><span class="block-label">सरल भावार्थ</span>${escapeHtml(verse.hindi_explanation.saral_bhavartha)}</div>`
           : ''
       ].join('')
     : `<div class="pending-note">इस अध्याय का हिन्दी अनुवाद अभी प्रतीक्षित है (मूल संस्कृत पाठ उपलब्ध है)।</div>`;
@@ -150,12 +158,14 @@ function buildVerseCardHtml(verse, chNum, isTargeted, totalVerses) {
     + `<div class="verse-top">`
     + `<a class="verse-id verse-permalink" href="/chapter/${chNum}/verse/${vNum}" title="श्लोक का सीधा लिंक">श्लोक ${vNum}</a>`
     + `<div class="verse-actions">`
-    + `<button type="button" class="share-btn" data-ch="${chNum}" data-v="${vNum}" aria-label="श्लोक साझा करें" title="श्लोक साझा करें"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>`
-    + `<button type="button" class="bm-btn" aria-label="बुकमार्क" title="Bookmark">☆</button>`
+    + `<button type="button" class="verse-action-btn copy-btn" aria-label="श्लोक कॉपी करें" title="श्लोक कॉपी करें"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>`
+    + `<button type="button" class="share-btn" data-ch="${chNum}" data-v="${vNum}" aria-label="श्लोक साझा करें" title="श्लोक साझा करें"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>`
+    + `<button type="button" class="bm-btn" aria-label="बुकमार्क करें" title="बुकमार्क करें"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>`
     + `</div></div>`
     + `<div class="sanskrit-block">${escapeHtml(verse.sanskrit_devanagari)}</div>`
+    + `<div class="verse-rule" aria-hidden="true"></div>`
     + translationHtml
-    + altHtml
+    + scholarlyHtml
     + versePagerHtml
     + `</article>`;
 }
@@ -230,11 +240,14 @@ export function renderSsrPage({
     title = `सभी 232 अध्याय सूची — श्री नर्मदा पुराण (रेवा खण्ड)`;
     description = `श्री नर्मदा पुराण (रेवा खण्ड) के समस्त ${totalChapters} अध्यायों की सम्पूर्ण विषय-सूची। ${translatedChapters} अध्याय सरल हिन्दी अनुवाद सहित उपलब्ध।`;
     canonicalUrl = `${baseUrl}/chapters`;
-    chapterHeaderHtml = `<h1>श्री नर्मदा पुराण (रेवा खण्ड) — सम्पूर्ण 232 अध्याय सूची</h1>`
+    chapterHeaderHtml = `<div class="chapter-kicker">विषय-सूची · रेवा खण्ड</div>`
+      + `<h1>श्री नर्मदा पुराण — 232 अध्याय</h1>`
       + `<div class="chapter-meta">`
-      + `<span>कुल अध्याय: <strong>${totalChapters}</strong></span>`
-      + `<span>कुल श्लोक: <strong>${totalVersesAll.toLocaleString('en-IN')}</strong></span>`
-      + `<span>हिन्दी पूर्ण: <strong>${translatedChapters}</strong></span>`
+      + `<span>${totalChapters} अध्याय</span>`
+      + `<span class="meta-sep" aria-hidden="true">·</span>`
+      + `<span>${totalVersesAll.toLocaleString('en-IN')} श्लोक</span>`
+      + `<span class="meta-sep" aria-hidden="true">·</span>`
+      + `<span>हिन्दी पूर्ण: ${translatedChapters}</span>`
       + `</div>`;
     versesHtml = `<div class="directory-grid">` + indexList.map((ch) => (
       `<a class="directory-card" href="/chapter/${ch.chapter_number}" data-ch="${ch.chapter_number}">`
@@ -367,13 +380,34 @@ export function renderSsrPage({
       );
     }
 
-    chapterHeaderHtml = `<h1>अध्याय ${chNum}: ${escapeHtml(cm.title_dev)}</h1>`
+    const countWordsSsr = (s) => {
+      const cleaned = String(s || '').replace(/[।॥,.;:'"()—–\-·/]+/g, ' ').trim();
+      return cleaned ? cleaned.split(/\s+/).length : 0;
+    };
+    let estMins = 0;
+    for (const v of verses) {
+      estMins += countWordsSsr(v.sanskrit_devanagari) / 115;
+      estMins += countWordsSsr(v.hindi_translation) / 165;
+      if (v.hindi_explanation?.saral_bhavartha) {
+        estMins += countWordsSsr(v.hindi_explanation.saral_bhavartha) / 185;
+      }
+    }
+    const estMinutes = Math.max(1, Math.round(estMins));
+
+    chapterHeaderHtml = `<div class="chapter-kicker">अध्याय ${chNum} · रेवा खण्ड</div>`
+      + `<h1>${escapeHtml(cm.title_dev)}</h1>`
+      + (cm.title_iast ? `<p class="chapter-iast-sub">${escapeHtml(cm.title_iast)}</p>` : '')
       + `<div class="chapter-meta">`
-      + `<span>श्लोक संख्या: <strong>${cm.total_verses}</strong></span>`
-      + `<span>स्थिति: <strong>${cm.hindi_ready ? 'संस्कृत + हिन्दी उपलब्ध' : 'मूल संस्कृत उपलब्ध (हिन्दी अनुवाद प्रतीक्षित)'}</strong></span>`
-      + `<span>स्रोत: GRETIL RKV (232 अध्याय)</span>`
-      + (cm.wisdomlib_url ? `<a href="${escapeHtml(cm.wisdomlib_url)}" target="_blank" rel="noopener">G. V. Tagare English Ref ↗</a>` : '')
-      + `</div>`;
+      + `<span>${cm.total_verses} श्लोक</span>`
+      + `<span class="meta-sep" aria-hidden="true">·</span>`
+      + `<span id="readingTimeMeta" title="संस्कृत + हिन्दी के अनुसार अनुमानित पठन समय">~${estMinutes} मिनट पठन</span>`
+      + `<span class="meta-sep" aria-hidden="true">·</span>`
+      + `<span>GRETIL RKV</span>`
+      + (cm.wisdomlib_url ? `<span class="meta-sep" aria-hidden="true">·</span><a href="${escapeHtml(cm.wisdomlib_url)}" target="_blank" rel="noopener noreferrer">G. V. Tagare Ref ↗</a>` : '')
+      + `</div>`
+      + (chNum === 1
+        ? `<div class="chapter-audio-row"><button type="button" id="playChapter1Btn" class="chapter-audio-btn" data-audio-trigger="ch1-full" aria-pressed="false"><svg class="btn-audio-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><polygon points="7,5 19,12 7,19"/></svg><span>अध्याय 1 सुनें</span><span class="chapter-audio-sub">· केवल हिन्दी अनुवाद</span></button></div>`
+        : '');
 
     versesHtml = verses
       .map((v) => buildVerseCardHtml(v, chNum, Boolean(targetVerse && Number(v.verse_number) === Number(targetVerse.verse_number)), verses.length))
@@ -400,7 +434,7 @@ export function renderSsrPage({
     jsonLdList
   });
 
-  const sidebarStatsText = `कुल ${totalChapters} अध्याय (${totalVersesAll.toLocaleString('en-IN')} श्लोक) · हिन्दी पूर्ण: ${translatedChapters}`;
+  const sidebarStatsHtml = `<span>हिन्दी पूर्ण: ${translatedChapters}</span><span>${totalVersesAll.toLocaleString('en-IN')} श्लोक</span>`;
   const sidebarLinksHtml = buildSidebarLinksHtml(indexList, activeChapter);
 
   const initialStateScript = `<script>window.__NP_INITIAL__=${safeJsonLd({
@@ -414,11 +448,11 @@ export function renderSsrPage({
   html = html.replace(/<!-- SEO_HEAD_START -->[\s\S]*?<!-- SEO_HEAD_END -->/, headTags);
   // Inject SSR sidebar content
   html = html.replace(
-    '<div class="sidebar-stats" id="sidebarStats"></div>',
-    `<div class="sidebar-stats" id="sidebarStats">${escapeHtml(sidebarStatsText)}</div>`
+    '<div class="sidebar-stats tabular-nums" id="sidebarStats"></div>',
+    `<div class="sidebar-stats tabular-nums" id="sidebarStats">${sidebarStatsHtml}</div>`
   );
   html = html.replace(
-    '<nav id="chapterList" class="chapter-list"></nav>',
+    '<nav id="chapterList" class="chapter-list" aria-label="अध्याय सूची"></nav>',
     `<nav id="chapterList" class="chapter-list" aria-label="अध्याय सूची">${sidebarLinksHtml}</nav>`
   );
   // Inject SSR reader content
@@ -436,16 +470,16 @@ export function renderSsrPage({
   );
   // Inject crawlable prev/next links
   html = html.replace(
-    '<a id="prevChapterBtn" class="nav-btn" href="/">← पिछला अध्याय</a>',
-    `<a id="prevChapterBtn" class="nav-btn${prevDisabled ? ' is-disabled' : ''}" href="${prevHref}"${prevDisabled ? ' aria-disabled="true"' : ''}>← पिछला अध्याय</a>`
+    '<a id="prevChapterBtn" class="nav-btn nav-btn-secondary" href="/">← पिछला अध्याय</a>',
+    `<a id="prevChapterBtn" class="nav-btn nav-btn-secondary${prevDisabled ? ' is-disabled' : ''}" href="${prevHref}"${prevDisabled ? ' aria-disabled="true"' : ''}>← पिछला अध्याय</a>`
   );
   html = html.replace(
-    '<span id="progressLabel" class="progress-label"></span>',
-    `<span id="progressLabel" class="progress-label">${escapeHtml(progressText)}</span>`
+    '<span id="progressLabel" class="progress-label tabular-nums"></span>',
+    `<span id="progressLabel" class="progress-label tabular-nums">${escapeHtml(progressText)}</span>`
   );
   html = html.replace(
-    '<a id="nextChapterBtn" class="nav-btn" href="/">अगला अध्याय →</a>',
-    `<a id="nextChapterBtn" class="nav-btn${nextDisabled ? ' is-disabled' : ''}" href="${nextHref}"${nextDisabled ? ' aria-disabled="true"' : ''}>अगला अध्याय →</a>`
+    '<a id="nextChapterBtn" class="nav-btn nav-btn-primary" href="/">अगला अध्याय →</a>',
+    `<a id="nextChapterBtn" class="nav-btn nav-btn-primary${nextDisabled ? ' is-disabled' : ''}" href="${nextHref}"${nextDisabled ? ' aria-disabled="true"' : ''}>अगला अध्याय →</a>`
   );
   // Inject initial route state right before app.js
   html = html.replace(
